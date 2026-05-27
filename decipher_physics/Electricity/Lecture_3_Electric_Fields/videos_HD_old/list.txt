@@ -1,6 +1,0 @@
-file padded_EField1.mp4
-file padded_EField2.mp4
-file padded_EField3.mp4
-file padded_EField4.mp4
-file padded_EField5.mp4
-file padded_EField6.mp4

@@ -298,7 +298,6 @@ class Generator2(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_2_Generation/audio/AC_2_Generator_2.mp3')
 
         # === CIRCUIT SETUP ===
         circuit_center = np.array([0, 0, 0])
@@ -615,7 +614,6 @@ class Generator3(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_2_Generation/audio/AC_2_Generator_3.mp3')
 
         # === TITLE ===
         title = TexText(r"How to generate Electromotive Force $\mathcal{E}$", font_size=48, color=WHITE,t2c={r"\Phi_B": PURPLE_A, r"\mathcal{E}": TEAL})
@@ -1372,7 +1370,6 @@ class Generator4(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0.0, 0.0), 5.34)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_2_Generation/audio/AC_2_Generator_4.mp3')
 
         # Color definitions
         red_block_color = "#E63946"  # Vibrant red
@@ -5012,7 +5009,7 @@ class Generator4(InteractiveScene):
         
         # === CREATE OUTRO CONTENT (from Capacitor8 scene) ===
         # Logo
-        logo = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png')
+        logo = ImageMobject('./Logo/Logo_white.png')
         logo.fix_in_frame()
         logo.shift(3*UP+2.5*RIGHT)
         

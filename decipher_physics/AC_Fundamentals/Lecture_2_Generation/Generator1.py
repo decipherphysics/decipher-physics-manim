@@ -12,7 +12,6 @@ class Generator1(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 71, 0, (0.0, 0.0, 0.34), 4.88)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_2_Generation/audio/AC_2_Generator_1.mp3')
 
         # Color definitions
         red_block_color = "#E63946"  # Vibrant red

@@ -10,7 +10,6 @@ from scipy.integrate import odeint
 
 class IntroScene(InteractiveScene):
     def construct(self):
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
 
         # best_view_text_1 = TexText("Tips for focus:",font_size=72).shift(UP*3.4).set_color(GREY_B)
@@ -68,7 +67,6 @@ class IntroScene(InteractiveScene):
         # timestamp_text = TexText(r"Studying for exams? Check the pinned comment for timestamps showing what's essential for your exam board.",font_size=32,color=GREY_C).to_edge(DOWN,buff=0.3).set_color(GREY_C)
         
         # self.play(FadeIn(best_view_text_1),FadeIn(phone_1),FadeIn(phone_2),FadeIn(phone_3),FadeIn(phone_text),FadeIn(phone_text_2),FadeIn(fs),FadeIn(FullScreen_text),FadeIn(notes_1),FadeIn(notes_2),FadeIn(notes_text_1),FadeIn(notes_text_2),run_time=1)
-        # # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
         # # self.play(FadeInByLetter(timestamp_text))
         # # self.wait(1)
 
@@ -77,7 +75,6 @@ class IntroScene(InteractiveScene):
         # # self.play(FadeInByLetter(decipher_text_1),FadeInByLetter(decipher_text_2))
         # self.wait(1.5)
         # self.play(FadeOut(best_view_text_1),FadeOut(phone_1),FadeOut(phone_2),FadeOut(phone_3),FadeOut(phone_text),FadeOut(phone_text_2),FadeOut(fs),FadeOut(FullScreen_text),FadeOut(notes_1),FadeOut(notes_2),FadeOut(notes_text_1),FadeOut(notes_text_2))
-        # # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')        
         # # self.wait(1)
 
 
@@ -91,7 +88,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -223,13 +219,11 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))  # ⏱️ t = 0:00.00
         self.wait(1)  # ⏱️ t = 0:01.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)  # ⏱️ t = 0:02.00
 
 
 # class IntroScene(InteractiveScene):
 #     def construct(self):
-#         self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
 
 #         best_view_text_1 = TexText("Recommended for best learning",font_size=72).shift(UP*3.4).set_color(GREY_B)
@@ -289,19 +283,15 @@ class IntroScene(InteractiveScene):
 #         notes_text_2 = TexText(r"take notes",font_size=48,color=GREY_C).next_to(notes_text_1,DOWN).set_color(GREY_C)
 #         timestamp_text = TexText(r"Studying for exams? Check the pinned comment for timestamps showing what's essential for your exam board.",font_size=32,color=GREY_C).to_edge(DOWN,buff=0.3).set_color(GREY_C)
 #         self.play(DrawBorderThenFill(notes_1),DrawBorderThenFill(notes_2),FadeInByLetter(notes_text_1),FadeInByLetter(notes_text_2),run_time=1)  # ⏱️ t = 0:03.00
-#         self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
 #         # self.play(FadeInByLetter(timestamp_text))
 #         self.wait(2)  # ⏱️ t = 0:04.00
 #         self.play(UnDrawBorderThenFadeFill(best_view_text_1),UnDrawBorderThenFadeFill(best_view_text_2),UnDrawBorderThenFadeFill(phone_1),UnDrawBorderThenFadeFill(phone_2),UnDrawBorderThenFadeFill(phone_3),UnDrawBorderThenFadeFill(phone_text),UnDrawBorderThenFadeFill(phone_text_2),UnDrawBorderThenFadeFill(fs),UnDrawBorderThenFadeFill(FullScreen_text),UnDrawBorderThenFadeFill(notes_1),UnDrawBorderThenFadeFill(notes_2),UnDrawBorderThenFadeFill(notes_text_1),UnDrawBorderThenFadeFill(notes_text_2))  # ⏱️ t = 0:06.00
-#         # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')        
 #         self.wait(1)  # ⏱️ t = 0:07.00
 
 
 class ElectricPotential1(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/electric_potential_1.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_1.mp3')
 
         self.wait(1)  # ⏱️ t = 0:00.00
         
@@ -559,7 +549,6 @@ class ElectricPotential1(InteractiveScene):
 class ElectricPotential2(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_2.mp3')
         
         self.wait(1)  # ⏱️ t = 0:00.00
         
@@ -1069,7 +1058,6 @@ class ElectricPotential2(InteractiveScene):
 class ElectricPotential3(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_3.mp3')
 
         
         # 1. Title and point charge system setup (matching previous scene style)
@@ -2547,7 +2535,6 @@ class ElectricPotential3(InteractiveScene):
 class ElectricPotential4(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_4.mp3')
 
         self.wait(1)  # ⏱️ t = 0:00.00
         
@@ -3250,7 +3237,6 @@ class ElectricPotential4(InteractiveScene):
 class ElectricPotential5(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_5.mp3')
         
         self.wait(1)  # ⏱️ t = 0:00.00
         
@@ -3785,7 +3771,6 @@ class ElectricPotential5(InteractiveScene):
 class ElectricPotential6(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_6.mp3')
         
         self.wait(1)  # ⏱️ t = 0:00.00
         
@@ -4532,7 +4517,6 @@ class ElectricPotential6(InteractiveScene):
 class ElectricPotential7(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_7.mp3')
 
         
         # Title matching the newer scene style
@@ -5177,7 +5161,6 @@ class ElectricPotential7(InteractiveScene):
         for pos in positions[1:]:
             self.play(x_tracker.animate.set_value(pos), run_time=1)  # ⏱️ t = 2:44.50
             self.wait(0.5)  # ⏱️ t = 2:45.50
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
 
         # One final sweep to show the relationship
         self.play(x_tracker.animate.set_value(2), run_time=2)  # ⏱️ t = 2:46.00
@@ -5186,7 +5169,6 @@ class ElectricPotential7(InteractiveScene):
         # Fade out demonstration
         self.remove(gradient_display,slope_indicator,tangent_line,curve_dot)
         self.add(initial_gradient_display,initial_slope_indicator,initial_tangent_line,initial_curve_dot)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')        
 
         self.play(
             FadeOut(axes), FadeOut(x_label), FadeOut(y_label), 
@@ -5586,7 +5568,6 @@ class ElectricPotential6_3(InteractiveScene):
 class ElectricPotential8(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_8.mp3')
         
         # Transform title to summary
         summary_title = TexText("Summary", font_size=48, color=WHITE).to_edge(UP, buff=0.5)
@@ -5944,7 +5925,6 @@ class ElectricPotential8(InteractiveScene):
 class Thumbnail(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio_revamp/Electric_Potential_revamp_6.mp3')
         
         # self.wait(1)  # ⏱️ t = 0:00.00
         

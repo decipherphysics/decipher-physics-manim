@@ -402,7 +402,6 @@ class Temperature0_v2(Scene):
         warm_red = "#CF6B45"
         vibrant_red = "#E63946"
         eq_blue = "#4E6E9E"
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L2_temp/audio/temperature1.mp3')
 
         # Cup geometry (same visual style as thermocontext scene, no particles/T labels).
         cup_bottom_y = -2.0
@@ -831,7 +830,6 @@ class Temperature2(Scene):
         title = TexText("Experiment: two blocks of iron", font_size=54, color=WHITE)
         title.move_to(np.array([0.0, 2.4, 0.0]))
         title_ul = Underline(title, buff=0.08, stroke_width=2)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L2_temp/audio/temperature2.mp3')
 
             # FadeIn(VGroup(b1, b2)),
         self.play(
@@ -1596,7 +1594,7 @@ class Temperature2(Scene):
         ## App plug here
 
 
-        logo = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png')
+        # logo = ImageMobject('./Logo/Logo_white.png')
         # logo.scale(0.5)
         logo.fix_in_frame()
         logo.shift(3*UP+2.5*RIGHT)
@@ -1972,7 +1970,7 @@ class Temperature2Thumbnail(Scene):
         self.add(logo_black_box)
 
         logo = ImageMobject(
-            "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png"
+            "./Logo/Logo_white.png"
         )
         logo.set_height(logo_corner_h * 3.5)
         logo.move_to(logo_black_box.get_center()).shift(0.5 * LEFT + 0.5 * DOWN)
@@ -2057,7 +2055,7 @@ class Temperature2ThumbnailV2(Scene):
         self.add(logo_black_box)
 
         logo = ImageMobject(
-            "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png"
+            "./Logo/Logo_white.png"
         )
         logo.set_height(logo_corner_h * 3.5)
         logo.move_to(logo_black_box.get_center()).shift(0.5 * RIGHT + 0.5 * DOWN)

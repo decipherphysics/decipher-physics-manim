@@ -10,7 +10,6 @@ import random
 
 class IntroScene(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
 
         best_view_text_1 = TexText("Recommended for best learning",font_size=72).shift(UP*3.4).set_color(GREY_B)
@@ -70,18 +69,15 @@ class IntroScene(InteractiveScene):
         notes_text_2 = TexText(r"take notes",font_size=48,color=GREY_C).next_to(notes_text_1,DOWN).set_color(GREY_C)
         timestamp_text = TexText(r"Studying for exams? Check the pinned comment for timestamps showing what's essential for your exam board.",font_size=32,color=GREY_C).to_edge(DOWN,buff=0.3).set_color(GREY_C)
         self.play(DrawBorderThenFill(notes_1),DrawBorderThenFill(notes_2),FadeInByLetter(notes_text_1),FadeInByLetter(notes_text_2),run_time=1)  # ⏱️ t = 0:03.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
         # self.play(FadeInByLetter(timestamp_text))
         self.wait(2)  # ⏱️ t = 0:04.00
         self.play(UnDrawBorderThenFadeFill(best_view_text_1),UnDrawBorderThenFadeFill(best_view_text_2),UnDrawBorderThenFadeFill(phone_1),UnDrawBorderThenFadeFill(phone_2),UnDrawBorderThenFadeFill(phone_3),UnDrawBorderThenFadeFill(phone_text),UnDrawBorderThenFadeFill(phone_text_2),UnDrawBorderThenFadeFill(fs),UnDrawBorderThenFadeFill(FullScreen_text),UnDrawBorderThenFadeFill(notes_1),UnDrawBorderThenFadeFill(notes_2),UnDrawBorderThenFadeFill(notes_text_1),UnDrawBorderThenFadeFill(notes_text_2))  # ⏱️ t = 0:06.00
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')        
         self.wait(1)  # ⏱️ t = 0:07.00
 
 
 class WhatIsCharge(InteractiveScene):
     def construct(self):
         # New opening sequence for the charge introduction
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene1.mp3')
 
         # Central "Charge" text with gradient
         charge_title = TexText(r"Charge", font_size=80)
@@ -300,7 +296,6 @@ class WhatIsCharge(InteractiveScene):
         final_charge.set_color_by_gradient(BLUE, RED)
         self.play(Transform(charge_title, final_charge))
         self.wait(1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene2.mp3')
         self.wait(1)
         # Clear everything for the main scene
         self.play(FadeOutByLetter(charge_title))
@@ -432,7 +427,6 @@ class WhatIsCharge(InteractiveScene):
         
 class Atoms(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene3.mp3')
 
         # Improved nucleus components with glow effects
         proton = GlowDot(radius=0.12, color=RED_C, glow_factor=2.0)
@@ -710,7 +704,6 @@ class Atoms(InteractiveScene):
 class BasicRuleOfCharge(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene4.mp3')
 
         # Enhanced visual design for charges
         charge1 = GlowDot(radius=0.4, color=RED_C, glow_factor=2.5)
@@ -908,8 +901,6 @@ class BasicRuleOfCharge(InteractiveScene):
 class ChargeQuantization(InteractiveScene):
     def construct(self):
         # Optional sound cue - you can add the path to your audio file
-        # self.add_sound(sound_file = '/path/to/your/audio/file.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene5.mp3')
 
         # Scene title
         title = TexText(r"Charge quantization", font_size=52).set_color_by_gradient(BLUE, PURPLE)
@@ -1098,7 +1089,6 @@ class ChargeQuantization(InteractiveScene):
 class ConductorsInsulators(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene6.mp3')
 
         # Create improved nuclei and electrons using GlowDots like previous scenes
         def create_nucleus():
@@ -1342,7 +1332,6 @@ class ConductorsInsulators(InteractiveScene):
 
 class ReturnToAmber(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene7.mp3')
 
         # "Let's go back to the experiment we mentioned at the start"
         intro_text = TexText(r"Rubbing fur on amber", font_size=48).set_color_by_gradient(GOLD_A, GOLD_C)
@@ -2282,7 +2271,6 @@ class ReturnToAmber(InteractiveScene):
 
 class Conservation(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene8.mp3')
 
         conservation_title = TexText(r"Conservation of Charge", font_size=48).set_color_by_gradient(PURPLE_A, PURPLE_C)
         conservation_title.to_edge(UP, buff=0.8)
@@ -2516,7 +2504,6 @@ class Conservation(InteractiveScene):
 
 class Outro(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/audio/scene8.mp3')
 
         summarytext = TexText(r"Summary", font_size=52).set_color_by_gradient(GOLD_A, BLUE_A).shift(3*UP)
         
@@ -2590,7 +2577,7 @@ class Outro(InteractiveScene):
 class Thumbnail(InteractiveScene):
     def construct(self):
         # Basic image loading
-        image = ImageMobject("/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_charge_revamp/Image.png")
+        image = ImageMobject("./Image.png")
         
         # Scale and position the image
         image.scale(2)  # Make it 2x larger
@@ -2610,7 +2597,6 @@ class Thumbnail(InteractiveScene):
 class Thumbnail_final(InteractiveScene):
     def construct(self):
 
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio1.mp3')
 
         # Enhanced visual design for charges (matching previous lecture)
         charge1 = GlowDot(radius=0.4, color=RED_C, glow_factor=2.5).scale(4)

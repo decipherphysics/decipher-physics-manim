@@ -13,7 +13,6 @@ from scipy.integrate import odeint
 class Kirchhoff1(InteractiveScene):
     def construct(self):
         # === PART 1: COMPLEX PARALLEL CIRCUIT ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_1.mp3')        
         # Create main battery (vertical, matching previous style)
         line1 = Line(start=np.array([-0.25, -0.25, 0]), end=np.array([0.25, -0.25, 0]), stroke_width=3, color=WHITE)
         line2 = Line(start=np.array([-0.4, -0.1, 0]), end=np.array([0.4, -0.1, 0]), stroke_width=3, color=WHITE)
@@ -337,14 +336,12 @@ class Kirchhoff1(InteractiveScene):
         self.wait(3)  # ⏱️ t = 0:17.00
         
         # === PART 7: FINAL FADE OUT ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             UnDrawBorderThenFadeFill(complete_circuit),
             UnDrawBorderThenFadeFill(kirchhoff_title),
             run_time=1
         )  # ⏱️ t = 0:20.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 0:21.00
 
@@ -366,7 +363,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -498,7 +494,6 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         # self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))  # ⏱️ t = 0:00.00
         self.wait(1)  # ⏱️ t = 0:01.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)  # ⏱️ t = 0:02.00
 
 
@@ -506,7 +501,6 @@ class IntroScene(InteractiveScene):
 class Kirchhoff2(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_2.mp3')        
         
         # === PART 1: TITLE ===
         title = TexText("Previous lecture:", font_size=48, color=WHITE).to_edge(UP, buff=0.5)
@@ -1085,7 +1079,6 @@ class Kirchhoff2(InteractiveScene):
             *[UnDrawBorderThenFadeFill(obj, run_time=2) for obj in all_objects if not hasattr(obj, 'points')],
             run_time=1
         )  # ⏱️ t = 1:32.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 1:34.00
 
@@ -1093,7 +1086,6 @@ class Kirchhoff2(InteractiveScene):
 class Kirchhoff3(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_3.mp3')        
         
         # === PART 1: MAIN TITLE ===
         main_title = TexText("Kirchhoff's current law (KCL):", font_size=48, color=WHITE)
@@ -2343,7 +2335,6 @@ class Kirchhoff3(InteractiveScene):
         ]
 
         # First undraw all the borders/outlines
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             UnDrawBorderThenFadeFill(equations_rect),
@@ -2351,7 +2342,6 @@ class Kirchhoff3(InteractiveScene):
             *[UnDrawBorderThenFadeFill(arrow) for arrow in current_arrows],
             *[UnDrawBorderThenFadeFill(obj) for obj in all_objects if obj is not None], run_time=1
         )  # ⏱️ t = 3:51.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 3:52.00
 
@@ -2361,7 +2351,6 @@ class Kirchhoff3(InteractiveScene):
 class Kirchhoff4(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_4.mp3')        
         
         # === PART 1: MAIN TITLE ===
         main_title = TexText("Solving the equations", font_size=48, color=WHITE)
@@ -3064,12 +3053,10 @@ class Kirchhoff4(InteractiveScene):
             p_battery_text, p_resistors_final, checkmark, work_text_final
         ]
         self.wait(5.5)  # ⏱️ t = 2:27.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj, run_time=1) for obj in all_objects]
         )  # ⏱️ t = 2:32.50
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 2:33.50
 
@@ -3077,7 +3064,6 @@ class Kirchhoff4(InteractiveScene):
 class Kirchhoff5(InteractiveScene):
     def construct(self):
         # === PART 1: TITLE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_5.mp3')        
 
         title = TexText(
             "How to determine current, power, and work done \\\\for any DC circuit:",
@@ -3410,14 +3396,12 @@ class Kirchhoff5(InteractiveScene):
         # === PART 7: FINAL FADE OUT ===
         
         everything_to_fade = VGroup(overlay, complete_complex_circuit, warning_text)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             UnDrawBorderThenFadeFill(everything_to_fade),
             *[FadeOut(obj) for obj in all_steps],
             run_time=1
         )  # ⏱️ t = 1:03.50
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 1:04.50
 
@@ -3426,7 +3410,6 @@ class Kirchhoff5(InteractiveScene):
 class Kirchhoff6(InteractiveScene):
     def construct(self):
         # === PART 1: TITLE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_6.mp3')        
 
         title = TexText("Shortcuts", font_size=48, color=WHITE)
         title.set_color_by_gradient(YELLOW, GOLD)
@@ -4450,9 +4433,7 @@ class Kirchhoff6(InteractiveScene):
             # Include any remaining labels
             wire_bat1_down,wire_bat1_up, battery_plus3, battery_minus3
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(UnDrawBorderThenFadeFill(everything_final, run_time=1))  # ⏱️ t = 3:02.50
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)  # ⏱️ t = 3:03.50
 
 
@@ -4460,7 +4441,6 @@ class Kirchhoff6(InteractiveScene):
 class Kirchhoff7(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_8_Kirchhoff/audio/Lecture_8_Kirchhoff_7.mp3')        
         
         # === PART 1: SUMMARY TITLE ===
         summary_title = TexText("Summary", font_size=48, color=WHITE).to_edge(UP, buff=0.5)
@@ -4792,13 +4772,11 @@ class Kirchhoff7(InteractiveScene):
         
         # Fade out summary bullet points
         summary_objects = [bullet1, bullet2, bullet3, step_i, step_ii, step_iii, step_iv, step_v, bullet4, summary_title]
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj, run_time=1) for obj in summary_objects],
             run_time=1
         )  # ⏱️ t = 1:42.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)  # ⏱️ t = 1:43.00
 

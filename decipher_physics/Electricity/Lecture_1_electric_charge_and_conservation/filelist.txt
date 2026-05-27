@@ -1,6 +1,0 @@
-file 'videos_synced/WhatIsCharge.mp4'
-file 'videos_synced/Atoms.mp4'
-file 'videos_synced/BasicRuleOfCharge.mp4'
-file 'videos_synced/ConductorsInsulators.mp4'
-file 'videos_synced/ReturnToAmber.mp4'
-file 'videos_synced/Outro.mp4'

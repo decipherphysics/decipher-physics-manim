@@ -22,7 +22,6 @@ class RC1(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_1.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -665,7 +664,6 @@ class RC2(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_2.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -3696,7 +3694,6 @@ class RC3(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_3.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -5376,7 +5373,6 @@ class RC4(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_4.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -7063,7 +7059,6 @@ class RC5(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_5.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -8965,7 +8960,6 @@ class RC6(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_6.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"
@@ -9711,7 +9705,6 @@ class RC7(InteractiveScene):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
         self.camera.frame.set_focal_distance(100)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_11_RC/audio/Lecture_11_RC_7.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"

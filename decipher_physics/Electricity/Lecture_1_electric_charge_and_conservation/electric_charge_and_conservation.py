@@ -21,7 +21,6 @@ def add_voiceover(scene, text, language="en", audio_filename="temp.mp3"):
     """
     tts = gTTS(text=text, lang=language, slow=False)
     tts.save(audio_filename)
-    scene.add_sound(audio_filename)
 
     return audio_filename
 
@@ -51,7 +50,6 @@ def sync_animation_with_audio(scene, audio_path, total_anim_time):
 
 class IntroScene(InteractiveScene):
     def construct(self):
-        # folder = "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Electromagnetism/videos/images/"
         # phys_casc_logo = ImageMobject(os.path.join(folder, "ikeda_map"),height=2.5)
         # phys_casc_text = TexText("PHYSICS CASCADE",font_size=48).next_to(phys_casc_logo,DOWN*0.2).set_color(GREY_B)
 
@@ -140,7 +138,6 @@ class IntroScene(InteractiveScene):
 class WhatIsCharge(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/1_elec_lecture1.mp3')
 
         Ambershape = RoundedRectangle(height=8,width=5,fill_color=GOLD_C,stroke_color=BLACK,stroke_width=0,fill_opacity=1).shift(5*LEFT)
 
@@ -279,7 +276,6 @@ class Atoms(InteractiveScene):
             orbits.append(orbit)
 
         # Optional sound cue
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/2_elec_lecture1.mp3')
         atom_text = TexText(r"Atom",font_size=52).shift(3.5*UP)
 
         # Animate all
@@ -350,7 +346,6 @@ class Atoms(InteractiveScene):
         self.wait(4)
 
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/3_elec_lecture1.mp3')
 
         self.play(*[FadeOut(o) for o in orbits],*[FadeOut(e) for e in electrons],FadeOut(nucleus_particles),FadeOut(atom_text))
         self.play(FadeIn(protonv),FadeIn(neutronv),FadeIn(electronv))
@@ -426,7 +421,6 @@ class BasicRuleOfCharge(InteractiveScene):
         # self.wait(1)
         # self.play(FadeOut(chargepos1),FadeOut(chargeneg1))
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/4_elec_lecture1.mp3')
 
         charge1 = Dot(radius=0.4,fill_color=RED_D)
         charge1_label = TexText(r"\textbf{+}",font_size=48)
@@ -595,7 +589,6 @@ class ConductorsInsulators(InteractiveScene):
         # for i in range(N_steps):
         #     drift(charge1),drift(charge2),drift(charge3),drift(charge4),drift(charge5),drift(charge6),drift(charge7),drift(charge8),drift(charge9)#,drift(charge10),drift(charge11),drift(charge12),drift(charge13)
         
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/5_elec_lecture1.mp3')
 
         protonbase = Dot(radius=0.2, fill_color=RED_D)
         electronbase = Dot(radius=0.1, fill_color=BLUE_D)
@@ -730,7 +723,6 @@ class ReturnToAmber(InteractiveScene):
         ScaleText1 = TexText(r"1 cm",font_size=32).next_to(Scale,UP).shift(0.4*DOWN)
 
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/6_elec_lecture1.mp3')
 
 
         self.play(FadeIn(Amber))
@@ -957,7 +949,6 @@ class ReturnToAmber(InteractiveScene):
         self.wait(2)
 
         ###
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/7_elec_lecture1.mp3')
         # self.wait(12)
 
 
@@ -1180,7 +1171,6 @@ class Outro(InteractiveScene):
         # charge11 = VGroup(Dot(radius=0.2,fill_color=RED_D),TexText(r"\textbf{+}",font_size=24)).shift(1*DOWN)
         # charge12 = VGroup(Dot(radius=0.2,fill_color=RED_D),TexText(r"\textbf{+}",font_size=24)).shift(1*RIGHT+1*DOWN)
         # audio_path1 = add_voiceover(self,text1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_1_electric_charge_and_conservation/sound/8_elec_lecture1.mp3')
 
         summarytext = TexText(r"Summary",font_size=52).shift(3*UP)
         summary_lines = [

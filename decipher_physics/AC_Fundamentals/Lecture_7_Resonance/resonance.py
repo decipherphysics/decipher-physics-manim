@@ -117,7 +117,6 @@ class Resonance1(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_7_Resonance/audio/Resonance1.mp3')
 
         vibrant_red = "#E63946"
         vibrant_blue = "#219EBC"
@@ -2459,7 +2458,6 @@ class Resonance2(Scene):
     equations top left; C, L, L, R slider animations; then half-power measure line and labels."""
     def construct(self):
         # --- Parameters (same as previous scene) ---
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_7_Resonance/audio/Resonance2.mp3')
 
         PI = np.pi
         omega_min_2 = 0.5
@@ -3889,7 +3887,6 @@ class Resonance3(Scene):
     """Summary: title, RLC circuit, bullet points, enlarged |I| vs ω graph with bandwidth measure, Q factor, then fade out."""
 
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_7_Resonance/audio/Resonance3.mp3')
 
         PI = np.pi
         omega_min_2 = 0.5
@@ -4151,7 +4148,6 @@ class Resonance3(Scene):
 class Resonance0(Scene):
     """Intro: V,I vs t with superposed voltage and RLC current; Radio Dial (C) slider; Resonance + RLC circuit; equations; lecture outline."""
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_7_Resonance/audio/Resonance0.mp3')
 
         PI = np.pi
         # Same multi-frequency mix as Resonance1 radio section

@@ -77,7 +77,6 @@ class IntroScene(InteractiveScene):
 class Coulomb(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio1.mp3')
 
         charge1 = Dot(radius=0.4,fill_color=RED_D)
         charge1_label = TexText(r"\textbf{+}",font_size=48)
@@ -306,7 +305,6 @@ class Coulomb(InteractiveScene):
 class Coulomb2(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio2.mp3')
 
         self.wait(2)
         # 1. Add Grid and coordinate system
@@ -696,7 +694,6 @@ class Coulomb3(InteractiveScene):
 class Coulomb3_2D(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio3.mp3')
 
         # 1. Axes (2D grid)
         grid = NumberPlane(x_range=[-5, 5], y_range=[-3, 3])#, background_line_style={"stroke_opacity": 0.4}
@@ -888,7 +885,6 @@ class Coulomb3_2D(InteractiveScene):
 class Coulomb4(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio4.mp3')
 
         # 1. Initial setup with two charges (no grid)
         p1 = np.array([-2.5, 0, 0])
@@ -1154,7 +1150,6 @@ class Coulomb4(InteractiveScene):
 class Coulomb5(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio5.mp3')
 
         # 1. Setup with two charges and Coulomb's law
         p1 = np.array([-2.5, 0, 0])
@@ -1448,7 +1443,6 @@ class Coulomb5(InteractiveScene):
 
 class Coulomb6(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio6.mp3')
 
 
         # 1. Add Grid and coordinate system
@@ -1696,10 +1690,8 @@ class Coulomb6(InteractiveScene):
 class Coulomb7(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_2_Coulombs_Law/audio/elec_2_Coulombs_audio7.mp3')
 
         # Add sound file (update path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/file.mp3')
 
         summarytext = TexText(r"Summary", font_size=52).shift(3*UP)
         summary_lines = [

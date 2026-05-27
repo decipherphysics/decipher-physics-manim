@@ -26,7 +26,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -158,14 +157,12 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))  # ⏱️ t = 0:00.00
         self.wait(1)  # ⏱️ t = 0:01.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)  # ⏱️ t = 0:02.00
 
 
 
 class Batteries1(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries1.mp3')        
 
         # === PART 1: TWO CHARGE SYSTEM WITH FIELD AND EQUIPOTENTIAL LINES ===
         
@@ -740,7 +737,6 @@ class Batteries1(InteractiveScene):
 
 class Batteries2(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries2.mp3')        
 
         # === PART 1: TWO CHARGE SYSTEM WITH FIELD AND EQUIPOTENTIAL LINES (FURTHER APART) ===
         
@@ -1379,7 +1375,6 @@ class Batteries2(InteractiveScene):
 
 class Batteries3(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries3.mp3')        
 
         # === PART 1: ELECTROCHEMICAL CELL TITLE ===
         
@@ -2058,7 +2053,6 @@ class Batteries3(InteractiveScene):
 
 class Batteries4(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries4.mp3')        
 
         # === PART 1: TITLE ===
         
@@ -2786,7 +2780,6 @@ class Batteries4(InteractiveScene):
 
 class Batteries5(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries5.mp3')        
 
         # === PART 1: TITLE ===
         
@@ -3307,10 +3300,8 @@ class Batteries5(InteractiveScene):
 
 class Batteries6 (InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries6.mp3')        
 
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/file.mp3')
         
         # Transform title to summary
         summary_title = TexText("Summary", font_size=48, color=WHITE).to_edge(UP, buff=0.5)
@@ -3485,7 +3476,6 @@ class Batteries6 (InteractiveScene):
 
 class Batteries0(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries_intro_new.mp3')        
 
         # === PART 1: TITLE ===
         
@@ -3831,14 +3821,12 @@ class Batteries0(InteractiveScene):
         glow_objects = []
         glow_objects.extend(zoom_electrons)
         glow_objects.append(nuclei_group)  # Add the entire nuclei_group directly
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj) for obj in regular_objects if obj in self.mobjects],
             *[FadeOut(obj) for obj in glow_objects if obj in self.mobjects],
             run_time=1
         )  # ⏱️ t = 0:31.00
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)  # ⏱️ t = 0:32.00
 
 
@@ -3846,7 +3834,6 @@ class Batteries0(InteractiveScene):
 
 class Thumbnail(InteractiveScene):
     def construct(self):
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries_intro_new.mp3')        
 
         # === PART 1: TITLE ===
         
@@ -4358,7 +4345,6 @@ class Thumbnail(InteractiveScene):
 
 class Thumbnail2(InteractiveScene):
     def construct(self):
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_5_Batteries/audio/batteries_intro_new.mp3')        
 
         # === PART 1: TITLE ===
         

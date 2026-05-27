@@ -100,7 +100,6 @@ class Ellipsoid(Surface):
 
 class Capacitor1(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_1.mp3')        
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
@@ -525,7 +524,6 @@ class Capacitor1(InteractiveScene):
 class Capacitor2(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_2.mp3')        
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
@@ -3104,7 +3102,6 @@ class Capacitor2(InteractiveScene):
 class Capacitor3(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_3.mp3')        
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
@@ -4200,7 +4197,6 @@ class Capacitor3(InteractiveScene):
 class Capacitor4(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_4.mp3')
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
@@ -6051,7 +6047,6 @@ class Capacitor4(InteractiveScene):
 class Capacitor5(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_5.mp3')
 
         vibrant_red = "#E63946"
         vibrant_blue = "#457B9D"
@@ -6775,7 +6770,6 @@ class Capacitor5(InteractiveScene):
 class Capacitor6(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_6.mp3')
 
         vibrant_red = "#E63946"
         vibrant_blue = "#457B9D"
@@ -8221,7 +8215,6 @@ class Capacitor6(InteractiveScene):
 
 class Capacitor7(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file='/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_7.mp3')
 
         vibrant_red = "#E63946"
         vibrant_blue = "#457B9D"
@@ -8670,12 +8663,11 @@ class Capacitor7(InteractiveScene):
 
 class Capacitor8(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file='/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_9_Capacitors/audio/Lecture_9_capacitance_8.mp3')
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0.0, 0.0), 12.0)
 
-        logo = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png')
+        # logo = ImageMobject('./Logo/Logo_white.png')
         # logo.scale(0.5)
         logo.fix_in_frame()
         logo.shift(3*UP+2.5*RIGHT)

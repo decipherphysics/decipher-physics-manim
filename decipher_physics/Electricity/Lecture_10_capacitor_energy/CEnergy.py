@@ -47,7 +47,6 @@ class SphereNoArtifacts(Surface):
 class CEnergy1(InteractiveScene):
     def construct(self):
         # Set up camera and lighting
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_10_capacitor_energy/audio/Lecture_10_CEnergy_edited_1.mp3')
 
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
@@ -600,7 +599,6 @@ class CEnergy1(InteractiveScene):
 
 class CEnergy2(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_10_capacitor_energy/audio/Lecture_10_CEnergy_edited_2.mp3')
 
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))

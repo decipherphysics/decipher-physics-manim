@@ -24,7 +24,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out

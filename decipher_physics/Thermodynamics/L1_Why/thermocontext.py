@@ -326,7 +326,6 @@ class ThermoContext1(Scene):
         # Part 1: Thermodynamics text sequence
         # ---------------------------
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L1_Why/audio/ThermoContext1.mp3')
         vibrant_red = "#E63946"
 
         title = TexText("Thermodynamics", font_size=92).set_color_by_gradient(ORANGE,BLUE)
@@ -1529,7 +1528,7 @@ class ThermoContext1(Scene):
         self.play(FadeOut(final_group), run_time=2)  # ⏱️ t = 6:12.00
 
 
-        logo = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png')
+        logo = ImageMobject('./Logo/Logo_white.png')
         # logo.scale(0.5)
         logo.fix_in_frame()
         logo.shift(3*UP+2.5*RIGHT)
@@ -1965,7 +1964,7 @@ class ThermoContextThumbnail(Scene):
         )
         logo_black_box.to_corner(UL, buff=0)
         self.add(logo_black_box)
-        logo = ImageMobject("/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png")
+        logo = ImageMobject("./Logo/Logo_white.png")
         logo.set_height(logo_corner_h * 3.5)
         logo.move_to(logo_black_box.get_center()).shift(0.5 * RIGHT + 0.5 * DOWN)
         self.add(logo)

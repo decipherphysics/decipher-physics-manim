@@ -415,7 +415,6 @@ class ACContext3(InteractiveScene):
         # Set up camera and lighting
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.00), 8.00)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_1_ACContext/audio/ACContext3.mp3')
 
         # Color definitions
         vibrant_red = "#E63946"

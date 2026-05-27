@@ -34,7 +34,6 @@ class Impedance2(InteractiveScene):
     """DC circuit → zoomed electrons + resistance/heat/R=V/I → AC source + sinusoidal electrons → move up + V,I vs t graph."""
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_5_Impedance/audio/Impedance2.mp3')
 
         # --- 1. Animate in simple DC circuit (centre): battery left, resistor right (Lecture 6 style) ---
         circuit_center = np.array([0, 0, 0])
@@ -1303,7 +1302,6 @@ class Impedance3(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_5_Impedance/audio/Impedance3.mp3')
 
         # Scale for entire 3D inductor (cylinder + coil + electrons)
         scale_3d = 1.25
@@ -3381,7 +3379,6 @@ class Impedance0(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_5_Impedance/audio/Impedance1.mp3')
 
         # --- 1. Large equation Z = R + j X upper centre ---
         z_eq_main = Tex(r"Z = R + j X", font_size=56, color=WHITE, t2c={"Z": GOLD, "R": PURPLE_A, "X": BLUE_B})

@@ -11,7 +11,6 @@ from scipy.integrate import odeint
 
 class IntroScene(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
 
         best_view_text_1 = TexText("Tips for focus:",font_size=72).shift(UP*3.4).set_color(GREY_B)
@@ -69,7 +68,6 @@ class IntroScene(InteractiveScene):
         timestamp_text = TexText(r"Studying for exams? Check the pinned comment for timestamps showing what's essential for your exam board.",font_size=32,color=GREY_C).to_edge(DOWN,buff=0.3).set_color(GREY_C)
         
         self.play(FadeIn(best_view_text_1),FadeIn(phone_1),FadeIn(phone_2),FadeIn(phone_3),FadeIn(phone_text),FadeIn(phone_text_2),FadeIn(fs),FadeIn(FullScreen_text),FadeIn(notes_1),FadeIn(notes_2),FadeIn(notes_text_1),FadeIn(notes_text_2),run_time=1)
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
         # self.play(FadeInByLetter(timestamp_text))
         # self.wait(1)
 
@@ -78,7 +76,6 @@ class IntroScene(InteractiveScene):
         # self.play(FadeInByLetter(decipher_text_1),FadeInByLetter(decipher_text_2))
         self.wait(1.5)
         self.play(FadeOut(best_view_text_1),FadeOut(phone_1),FadeOut(phone_2),FadeOut(phone_3),FadeOut(phone_text),FadeOut(phone_text_2),FadeOut(fs),FadeOut(FullScreen_text),FadeOut(notes_1),FadeOut(notes_2),FadeOut(notes_text_1),FadeOut(notes_text_2))
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')        
         # self.wait(1)
 
 
@@ -92,7 +89,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -224,13 +220,12 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         # self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))
         self.wait(1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         # self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)
 
 
 class YTBG(InteractiveScene):
     def construct(self):
-        image = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/Image_2.png').scale(0.45)
+        image = ImageMobject('./Image_2.png').scale(0.45)
 
         title_text = TexText("DECIPHER PHYSICS", font_size=60, color=WHITE).fix_in_frame()
         subtitle_text = TexText("ANIMATED PHYSICS LECTURES", 
@@ -242,7 +237,6 @@ class YTBG(InteractiveScene):
 class Ohm1(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_1.mp3')        
 
         # === PART 1: TITLE ===
         
@@ -591,7 +585,6 @@ class Ohm1(InteractiveScene):
             point_marker, diagonal_line1, diagonal_line2, zoom_box, scale_text,
             components_group, current_eq, question_text
         ]
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj) if hasattr(obj, 'get_stroke_width') and obj.get_stroke_width() > 0 
@@ -603,7 +596,6 @@ class Ohm1(InteractiveScene):
             *[FadeOut(glow_obj) for glow_obj in glow_objects],
             run_time=2
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -611,7 +603,6 @@ class Ohm1(InteractiveScene):
 class Ohm2(InteractiveScene):
     def construct(self):
         # === PART 1: FADE IN CONDUCTING WIRE WITH ELECTRONS AND NUCLEI ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_2.mp3')        
 
         # Create the wire - extended to fill screen
         wire_box = Rectangle(
@@ -1535,7 +1526,6 @@ class Ohm2(InteractiveScene):
         self.wait(12)
         # Execute cleanup
         self.play(*undraw_animations, *electron_fadeout,run_time=1.5)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
         
@@ -1545,7 +1535,6 @@ class Ohm2(InteractiveScene):
 class Ohm3(InteractiveScene):
     def construct(self):
         # === PART 1: TITLE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_3.mp3')        
 
         # Create title
         title = TexText("What determines $I$?", font_size=42).set_color_by_gradient(YELLOW,GREEN)
@@ -2631,7 +2620,6 @@ class Ohm3(InteractiveScene):
         )
         
         # Update temperature tracker to -40°C
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
         self.play(self.temperature_value.animate.set_value(-40), run_time=1)
         
         # Minimal nuclei vibrations for coldest temperature (-40°C)
@@ -2693,7 +2681,6 @@ class Ohm3(InteractiveScene):
         permanent_points_neg40 = [axes.coords_to_point(0, 0), axes.coords_to_point(4, final_current_neg40)]
         iv_line_neg40_permanent.set_points_as_corners(permanent_points_neg40)
         self.add(iv_line_neg40_permanent)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
 
         self.wait(2.5)
         
@@ -2732,7 +2719,6 @@ class Ohm3(InteractiveScene):
             *[FadeOut(glow_obj) for glow_obj in glow_objects],
             run_time=1
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -2740,7 +2726,6 @@ class Ohm3(InteractiveScene):
 class Ohm4(InteractiveScene):
     def construct(self):
         # === PART 1: TITLE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_4.mp3')        
 
         # Create new title
         title = TexText("Short circuiting", font_size=42).set_color_by_gradient(YELLOW, RED_A)
@@ -3364,14 +3349,12 @@ class Ohm4(InteractiveScene):
             glow_objects.extend(nucleus)
         
         # UnDrawBorderThenFadeFill everything except GlowDots first
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')        
         self.play(
             *[UnDrawBorderThenFadeFill(obj) if hasattr(obj, 'get_stroke_width') and obj.get_stroke_width() > 0 
               else UnDrawBorderThenFadeFill(obj) for obj in objects_to_fade],
             *[FadeOut(glow_obj) for glow_obj in glow_objects],
             run_time=1.5
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -3379,7 +3362,6 @@ class Ohm4(InteractiveScene):
 class Ohm5(InteractiveScene):
     def construct(self):
         # === PART 1: TITLE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_5.mp3')        
 
         # Create title
         title = TexText("Resistivity", font_size=42).set_color_by_gradient(YELLOW, RED_A)
@@ -4196,7 +4178,6 @@ class Ohm5(InteractiveScene):
             *[FadeOut(glow_obj) for glow_obj in glow_objects],
             run_time=2
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -4204,10 +4185,8 @@ class Ohm5(InteractiveScene):
 
 class Ohm6 (InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_6_Ohm/audio/Lecture_6_Ohm_6.mp3')        
 
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/file.mp3')
         
         # Transform title to summary
         summary_title = TexText("Summary", font_size=48, color=WHITE).to_edge(UP, buff=0.5)

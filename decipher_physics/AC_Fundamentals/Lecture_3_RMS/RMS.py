@@ -16,7 +16,6 @@ class RMS1(InteractiveScene):
         # Set up camera and lighting (match AC generator scenes)
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_3_RMS/audio/RMS_1.mp3')
 
         # === V vs t GRAPH (centre, 325 V max) ===
         V_max = 325
@@ -661,7 +660,6 @@ class RMS2(InteractiveScene):
         # Set up camera and lighting (match AC generator scenes)
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_3_RMS/audio/RMS_2.mp3')
 
         # Color scheme from Generator scenes
         cobalt_blue = "#2E5C8A"

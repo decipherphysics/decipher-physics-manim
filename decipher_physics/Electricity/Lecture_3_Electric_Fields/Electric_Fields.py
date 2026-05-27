@@ -77,7 +77,6 @@ class EField1(InteractiveScene):
     def construct(self):
 
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio1.mp3')
 
         self.wait(2)
         
@@ -305,7 +304,6 @@ class EField2(InteractiveScene):
     def construct(self):
 
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio2.mp3')
 
         self.wait(2)
         
@@ -567,8 +565,6 @@ class EField2(InteractiveScene):
 class EField3(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/efield_3_multiple_charges.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio3.mp3')
 
         self.wait(2)
         
@@ -950,8 +946,6 @@ class EField3(InteractiveScene):
 class EField4(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/efield_4_continuous_distributions.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio4.mp3')
 
         self.wait(2)
         
@@ -1374,9 +1368,7 @@ class EField4(InteractiveScene):
 class EField5(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/efield_5_derivation.mp3')
         
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio5.mp3')
 
         self.wait(2)
         
@@ -2361,8 +2353,6 @@ class EField5(InteractiveScene):
 class EField6(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/efield_6_summary.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio/elec_3_EField_audio6.mp3')
 
         # self.wait(2)
         

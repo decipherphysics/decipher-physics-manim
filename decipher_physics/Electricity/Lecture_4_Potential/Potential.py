@@ -77,8 +77,6 @@ class IntroScene(InteractiveScene):
 class ElectricPotential1(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/electric_potential_1.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_1_descript.mp3')
 
         self.wait(1)
         
@@ -325,7 +323,6 @@ class ElectricPotential1(InteractiveScene):
 class ElectricPotential2(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_2_descript.mp3')
         
         self.wait(1)
         
@@ -808,7 +805,6 @@ class ElectricPotential2(InteractiveScene):
 class ElectricPotential3(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_3.mp3')
         
         # self.wait(1)
         
@@ -1422,7 +1418,6 @@ class ElectricPotential3(InteractiveScene):
 class ElectricPotential4(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_4.mp3')
         
         self.wait(1)
         
@@ -1838,7 +1833,6 @@ class ElectricPotential4(InteractiveScene):
 class ElectricPotential5(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_5.mp3')
         
         self.wait(1)
         
@@ -2454,7 +2448,6 @@ class ElectricPotential5(InteractiveScene):
 class ElectricPotential6(InteractiveScene):
     def construct(self):
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_6.mp3')
 
         # Initial pause
         # self.wait(1)
@@ -2835,7 +2828,6 @@ class ElectricPotential6(InteractiveScene):
 class ElectricPotential7(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_4_Potential/audio/elec_4_potential_7.mp3')
         
         summarytext = TexText(r"Summary", font_size=52).shift(3*UP)
         summary_lines = VGroup(

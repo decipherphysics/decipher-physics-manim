@@ -7,7 +7,6 @@ from scipy.integrate import odeint
 
 class IntroScene(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
 
         best_view_text_1 = TexText("Tips for focus:",font_size=72).shift(UP*3.4).set_color(GREY_B)
@@ -65,7 +64,6 @@ class IntroScene(InteractiveScene):
         timestamp_text = TexText(r"Studying for exams? Check the pinned comment for timestamps showing what's essential for your exam board.",font_size=32,color=GREY_C).to_edge(DOWN,buff=0.3).set_color(GREY_C)
         
         self.play(FadeIn(best_view_text_1),FadeIn(phone_1),FadeIn(phone_2),FadeIn(phone_3),FadeIn(phone_text),FadeIn(phone_text_2),FadeIn(fs),FadeIn(FullScreen_text),FadeIn(notes_1),FadeIn(notes_2),FadeIn(notes_text_1),FadeIn(notes_text_2),run_time=1)  # ⏱️ t = 0:00.00
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')        
         # self.play(FadeInByLetter(timestamp_text))
         # self.wait(1)
 
@@ -74,7 +72,6 @@ class IntroScene(InteractiveScene):
         # self.play(FadeInByLetter(decipher_text_1),FadeInByLetter(decipher_text_2))
         self.wait(1.5)  # ⏱️ t = 0:01.00
         self.play(FadeOut(best_view_text_1),FadeOut(phone_1),FadeOut(phone_2),FadeOut(phone_3),FadeOut(phone_text),FadeOut(phone_text_2),FadeOut(fs),FadeOut(FullScreen_text),FadeOut(notes_1),FadeOut(notes_2),FadeOut(notes_text_1),FadeOut(notes_text_2))  # ⏱️ t = 0:02.50
-        # self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')        
         # self.wait(1)
 
 
@@ -88,7 +85,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -220,7 +216,6 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))  # ⏱️ t = 0:03.50
         self.wait(1)  # ⏱️ t = 0:04.50
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)  # ⏱️ t = 0:05.50
 
 
@@ -229,7 +224,6 @@ class EField1(InteractiveScene):
     def construct(self):
 
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField1.mp3')
 
         self.wait(2)
         
@@ -469,7 +463,6 @@ class EField1(InteractiveScene):
         self.wait(2)
         # self.play(FadeInByLetter(efield_desc))
         self.wait(5)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         # 12. Clean exit
             # FadeOut(efield_desc),
@@ -488,13 +481,11 @@ class EField1(InteractiveScene):
             UnDrawBorderThenFadeFill(grid)
         )
         self.remove(efield_intro,sphere1_label,sphere2_label,test_charge_label,field_question_sphere)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)
 
 class EField2(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField2.mp3')
 
         # Initialize with standard setup
         grid = NumberPlane(x_range=[-5, 5, 1], y_range=[-3, 3, 1])
@@ -846,9 +837,7 @@ class EField2(InteractiveScene):
         self.wait(1)
         self.play(q2_charge_tracker.animate.set_value(2.0), run_time=2)
         self.wait(2)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         # Remove updater before cleanup
         field_arrows.clear_updaters()
@@ -861,14 +850,12 @@ class EField2(InteractiveScene):
             *[FadeOut(mob) for mob in self.mobjects],
             run_time=2
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
 class EField3(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField3.mp3')
 
         # 1. Setup grid and coordinate system
         grid = NumberPlane(x_range=[-5, 5, 1], y_range=[-3, 3, 1])
@@ -1117,7 +1104,6 @@ class EField3(InteractiveScene):
             font_size=32,
             color=YELLOW
         ).to_edge(UP, buff=0.5)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField4.mp3')
 
         self.play(ReplacementTransform(superposition_text, fieldline_text))
         # self.wait(2)
@@ -1493,7 +1479,6 @@ class EField3(InteractiveScene):
         # Final cleanup
         self.add(initial_q1_dot,initial_label1,initial_q2_dot,initial_label2)
         self.remove(q1_dot,label1,q2_dot,label2)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(line) for line in two_charge_lines],
@@ -1508,14 +1493,12 @@ class EField3(InteractiveScene):
             FadeOutByLetter(strong_field_text),
             FadeOutByLetter(weak_field_text),
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)
 
 
 class EField4(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField5.mp3')
 
         self.wait(2)
         
@@ -2167,9 +2150,7 @@ class EField4(InteractiveScene):
 
         self.play(FadeInByLetter(E_iron_text),FadeInByLetter(E_iron_text2))
         self.wait(3)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.wait(1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         # Final cleanup
         self.play(
@@ -2184,7 +2165,6 @@ class EField4(InteractiveScene):
             FadeOutByLetter(iron_text),
             run_time=1.5
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -2194,8 +2174,6 @@ class EField4(InteractiveScene):
 class EField5(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        # self.add_sound(sound_file = '/path/to/your/audio/efield_6_summary.mp3')
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField6.mp3')
         
         # Enhanced summary title with gradient and shadow effect
         summarytext = TexText(r"Summary", font_size=52).set_color_by_gradient(YELLOW, GOLD).shift(3*UP)
@@ -2289,7 +2267,7 @@ class EField5(InteractiveScene):
 class Thumbnail(InteractiveScene):
     def construct(self):
         # Basic image loading
-        image = ImageMobject("/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/Image.png")
+        image = ImageMobject("./Image.png")
         
         # Scale and position the image
         image.scale(2)  # Make it 2x larger
@@ -2311,7 +2289,6 @@ class Thumbnail(InteractiveScene):
 class Thumbnail_final(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_3_Electric_Fields/audio_revamp/EField3.mp3')
 
         # 1. Setup grid and coordinate system
         grid = NumberPlane(x_range=[-5, 5, 1], y_range=[-3, 3, 1])

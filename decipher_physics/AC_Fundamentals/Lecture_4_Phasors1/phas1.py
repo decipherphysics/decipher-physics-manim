@@ -32,7 +32,6 @@ class Phas1(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_4_Phasors1/audio/Phasors_1.mp3')
 
         # === Realistic RLC example (50 Hz, standard components) ===
         # R = 120 Ω, L = 180 mH, C = 22 µF, f = 50 Hz → ω = 314 rad/s
@@ -690,7 +689,6 @@ class Phas2(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_4_Phasors1/audio/Phasors_2.mp3')
 
         # Parameters: one cycle, zero phase initially; negative phase shifts for visuals
         A_1_val = 1.5
@@ -2065,7 +2063,7 @@ class Phas2(InteractiveScene):
         self.play(*[FadeOut(m) for m in all_mobs], run_time=1)  # ⏱️ t = 8:31.00
         # self.wait(0.5)
 
-        logo = ImageMobject('/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Logo/Logo_white.png')
+        logo = ImageMobject('./Logo/Logo_white.png')
         # logo.scale(0.5)
         logo.fix_in_frame()
         logo.shift(3*UP+2.5*RIGHT)

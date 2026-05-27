@@ -69,7 +69,6 @@ class Power1(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_6_Power/audio/Power_1.mp3')
 
         # --- 1. I,V,P vs t graph (centre): axes and labels ---
         graph_center = np.array([0, 0, 0])
@@ -435,7 +434,6 @@ class Power2(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_6_Power/audio/Power_2.mp3')
 
         # --- 1. Equation P(t) = dU(t)/dt: first P(t), then the rest; P green, U yellow ---
         p_part = Tex(r"P(t)", font_size=48, color=WHITE, t2c={"P": GREEN})
@@ -1927,7 +1925,6 @@ class Power3(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_6_Power/audio/Power_3.mp3')
         self.wait(0.5)  # ⏱️ t = 0:00.00
         # --- 1. V, I, P vs t graph (left, vertically centred), same style as Power2 ---
         graph_center_p3 = np.array([-3.2, -1.6, 0])
@@ -2849,7 +2846,6 @@ class Power4(InteractiveScene):
     def construct(self):
         self.camera.light_source.move_to(np.array([8, 6, 8]))
         self.camera.frame.reorient(0, 0, 0, (0.0, 0, 0.0), 8.0)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/AC_Fundamentals/Lecture_6_Power/audio/Power_4.mp3')
 
         # --- 1. Upper centre: ⟨P(t)⟩ = Real Power P (P in PURPLE_A), Underline, "Power dissipated" ---
         real_heading = Tex(

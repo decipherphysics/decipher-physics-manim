@@ -25,7 +25,6 @@ class IntroScene(InteractiveScene):
         # Method 2: Reduce perspective effect by moving camera far away
         # This keeps perspective but minimizes the effect
         self.camera.frame.set_focal_distance(100)  # Much larger than default (~20)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 04 s.mp3')
 
         # Zoom out the camera to make Lorenz attractor appear smaller
         self.camera.frame.set_width(20)  # Default is ~14, increase to zoom out
@@ -157,7 +156,6 @@ class IntroScene(InteractiveScene):
         # Hold the final frame for a moment
         self.play(FadeInByLetter(title_text),FadeInByLetter(subtitle_text))
         self.wait(1)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
         self.play(FadeOut(title_text),FadeOut(subtitle_text),FadeOut(new_path),run_time=1)
 
 
@@ -165,7 +163,6 @@ class IntroScene(InteractiveScene):
 class Energy1(InteractiveScene):
     def construct(self):
         # === PART 1: RECREATE CIRCUIT DIAGRAM FROM PREVIOUS LECTURE ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_1.mp3')        
 
         # Create vertical circuit diagram battery symbol
         line1 = Line(start=np.array([-0.3, -0.3, 0]), end=np.array([0.3, -0.3, 0]), stroke_width=3, color=WHITE)
@@ -947,7 +944,6 @@ class Energy1(InteractiveScene):
 
 class Energy2(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_2.mp3')        
 
         # === PART 1: RECREATE CIRCUIT DIAGRAM FROM PREVIOUS LECTURE ===
         lecture_heading = TexText("\\underline{Previous lecture:}", font_size=52).set_color_by_gradient(YELLOW,WHITE)
@@ -2413,14 +2409,12 @@ class Energy2(InteractiveScene):
         for nucleus in nuclei_group:
             glow_objects.extend(nucleus)
 
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj, run_time=1) for obj in remaining_circuit_objects],
             *[UnDrawBorderThenFadeFill(obj, run_time=1) for obj in remaining_text_objects],
             *[FadeOut(obj, run_time=1) for obj in glow_objects]
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -2428,7 +2422,6 @@ class Energy2(InteractiveScene):
 class Energy3(InteractiveScene):
     def construct(self):
         # === PART 1: CREATE EXTENDED CIRCUIT DIAGRAM WITH THREE RESISTORS ===
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_3.mp3')        
 
         # Create vertical circuit diagram battery symbol
         line1 = Line(start=np.array([-0.3, -0.3, 0]), end=np.array([0.3, -0.3, 0]), stroke_width=3, color=WHITE)
@@ -3541,7 +3534,6 @@ class Energy3(InteractiveScene):
             *[UnDrawBorderThenFadeFill(obj, run_time=1.5) for obj in circuit_objects],
             *[UnDrawBorderThenFadeFill(obj, run_time=1.5) for obj in text_objects]
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -3549,7 +3541,6 @@ class Energy3(InteractiveScene):
 class Energy4(InteractiveScene):
     def construct(self):
         # Initialize electron motion control
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_4.mp3')        
 
         self.electron_motion_enabled = False
         
@@ -4359,7 +4350,6 @@ class Energy4(InteractiveScene):
 
 class Energy5(InteractiveScene):
     def construct(self):
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_5.mp3')        
 
         title = TexText("How can we make this useful?", font_size=52, color=WHITE).set_color_by_gradient(WHITE,YELLOW)
         title.to_edge(UP, buff=0.5)
@@ -5175,14 +5165,12 @@ class Energy5(InteractiveScene):
         ]
         
         # Fade out all objects
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 02 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj, run_time=2) for obj in circuit_objects],
             *[UnDrawBorderThenFadeFill(obj, run_time=2) for obj in text_objects],
             run_time=2
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 
@@ -5191,7 +5179,6 @@ class Energy5(InteractiveScene):
 class Energy6(InteractiveScene):
     def construct(self):
         # Add audio file (adjust path as needed)
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Electricity/Lecture_7_Energy/audio/Lecture_7_energy_audacity_6.mp3')        
         
         # === PART 1: SUMMARY TITLE ===
         summary_title = TexText("Summary", font_size=48, color=WHITE).to_edge(UP, buff=0.5)
@@ -5643,13 +5630,11 @@ class Energy6(InteractiveScene):
         
         # Fade out summary bullet points
         summary_objects = [bullet1, bullet2, bullet3, bullet4, bullet5, summary_title]
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.play(
             *[UnDrawBorderThenFadeFill(obj, run_time=1) for obj in summary_objects],
             run_time=1
         )
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/SilenceMp3s/Silence 01 s.mp3')
 
         self.wait(1)
 

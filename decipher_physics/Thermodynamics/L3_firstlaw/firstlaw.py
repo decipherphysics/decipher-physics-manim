@@ -7,7 +7,6 @@ class FirstLaw1(Scene):
         vibrant_red = "#E63946"
         vibrant_blue = BLUE
         eq_color = "#766A9F"
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/audio/firstlaw1.mp3')
 
         block_size = 1.5
         y0 = 0.2
@@ -221,7 +220,6 @@ class FirstLaw2(Scene):
         vibrant_red = "#E63946"
         vibrant_blue = BLUE
         eq_color = "#766A9F"
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/audio/firstlaw2.mp3')
 
         block_size = 1.5
         y0 = 0.2
@@ -419,7 +417,7 @@ class FirstLaw2(Scene):
 
         ph_size = 1.85
         ph1 = ImageMobject(
-            "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/images/clear-ice-cube-stockcake.jpg.webp"
+            "./images/clear-ice-cube-stockcake.jpg.webp"
         ).set_z_index(41)
         ph1.set_height(ph_size)
         ph1.move_to(np.array([-4.1, 0.6, 0.0]))
@@ -433,7 +431,7 @@ class FirstLaw2(Scene):
         self.play(FadeIn(arr1), run_time=1)  # ⏱️ t = 0:54.00
 
         ph2 = ImageMobject(
-            "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/images/7360.jpg.webp"
+            "./images/7360.jpg.webp"
         ).set_z_index(41)
         ph2.set_height(ph_size)
         ph2.move_to(np.array([0.2, 0.6, 0.0]))
@@ -444,7 +442,7 @@ class FirstLaw2(Scene):
         self.play(FadeIn(arr2), run_time=1)  # ⏱️ t = 0:56.50
 
         ph3 = ImageMobject(
-            "/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/images/6.jpg.webp"
+            "./images/6.jpg.webp"
         ).set_z_index(41)
         ph3.set_height(ph_size)
         ph3.set_width(ph_size, stretch=True)
@@ -1182,7 +1180,6 @@ class FirstLaw3(Scene):
         vibrant_red = "#E63946"
         vibrant_blue = BLUE
         eq_color = "#766A9F"
-        self.add_sound(sound_file = '/Users/ncdv24/Documents/Other/Cognition_Cascade/manim/Physics_App/Thermodynamics/L3_firstlaw/audio/firstlaw3.mp3')
 
         # Left-side summary heading.
         summary_title = TexText("Summary", font_size=60, color=WHITE)
