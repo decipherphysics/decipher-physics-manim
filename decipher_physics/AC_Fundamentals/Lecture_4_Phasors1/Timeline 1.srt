@@ -1,0 +1,420 @@
+1
+00:00:00,880 --> 00:00:06,080
+In AC circuits, most relevant quantities, like voltages and currents, resemble sinusoidal
+
+2
+00:00:06,080 --> 00:00:13,040
+waveforms like this. And at first, this seems perfectly fine. For simple situations, like this
+
+3
+00:00:13,040 --> 00:00:18,880
+circuit with only a resistor, the maths is very neat, where a sinusoidal voltage yields sinusoidal
+
+4
+00:00:18,880 --> 00:00:24,960
+current which is perfectly aligned. But for most real circuits, where we have things like capacitors
+
+5
+00:00:24,960 --> 00:00:32,640
+and inductors, the maths quickly gets complicated. For example, in this simple RLC circuit,
+
+6
+00:00:32,640 --> 00:00:36,640
+the voltage drops of each component as a function of time look like so.
+
+7
+00:00:38,720 --> 00:00:45,840
+And as you can see, this looks rather messy. However, these three waves, sum together, yield
+
+8
+00:00:45,840 --> 00:00:52,400
+this very simple sinusoidal curve which would be our voltage input in this example. But I certainly
+
+9
+00:00:52,400 --> 00:00:57,600
+wouldn't have blamed you if you couldn't see that just by looking at it. Similarly, if we
+
+10
+00:00:57,600 --> 00:01:02,320
+wrote out the three functions for these graphs, which are all sinusoids, you'd probably have a
+
+11
+00:01:02,320 --> 00:01:07,200
+rough time crunching the numbers to show that the sum of these is equal to the input waveform equation.
+
+12
+00:01:08,320 --> 00:01:12,800
+Overall, maths involving many sinusoidal waveforms quickly gets complicated,
+
+13
+00:01:13,520 --> 00:01:19,680
+and this is of course unavoidable when learning AC electricity. It turns out, however, that there
+
+14
+00:01:19,680 --> 00:01:25,360
+exists a beautiful shortcut for dealing with waves like this. Instead of tracking how things change
+
+15
+00:01:25,360 --> 00:01:32,320
+with time, we can freeze time and completely forget about it. This allows us to represent each waveform
+
+16
+00:01:32,320 --> 00:01:39,040
+with a simple static arrow known as a phaser. Using phasers, we'll see that problems like this
+
+17
+00:01:39,040 --> 00:01:45,600
+instantly become simple and visually intuitive. In this layout, it is obvious to see how these three
+
+18
+00:01:45,600 --> 00:01:51,280
+waves might sum together to the total voltage. So in this video, we are going to go through
+
+19
+00:01:51,280 --> 00:01:57,600
+phasers from scratch. We'll find out exactly what they are, why we can use them in AC circuits,
+
+20
+00:01:57,600 --> 00:02:04,640
+and exactly what they're useful for. Let's begin. To start with, we're going to forget this example
+
+21
+00:02:04,640 --> 00:02:10,400
+with resistors, capacitors, and inductors, and in fact forget circuits altogether. Instead, we'll just
+
+22
+00:02:10,400 --> 00:02:16,000
+think about waves in general. Suppose we have a single oscillation, a simple sine wave like so.
+
+23
+00:02:16,800 --> 00:02:24,320
+This wave has amplitude A1 and angular frequency omega. So, the equation is simply A1 times sine
+
+24
+00:02:24,320 --> 00:02:30,560
+omega t. There's nothing complicated here. This wave just continually oscillates like this forever.
+
+25
+00:02:32,400 --> 00:02:38,080
+More generally, a wave has three components. The amplitude controls the height of the wave,
+
+26
+00:02:38,080 --> 00:02:42,720
+the frequency controls how quickly it oscillates. And we also have the phase shift, phi,
+
+27
+00:02:42,720 --> 00:02:48,640
+which determines how much the wave is offset along the x-axis. For a single wave, this doesn't really
+
+28
+00:02:48,640 --> 00:02:54,320
+matter, but when we have multiple waves, the phase shift is essential. So let's suppose we have another
+
+29
+00:02:54,320 --> 00:02:59,680
+wave. This wave is oscillating at the same frequency omega, but it has a different amplitude, which we'll
+
+30
+00:02:59,680 --> 00:03:05,600
+label A2. And it's slightly out of step compared to the first wave, so it has a phase shift, which we'll
+
+31
+00:03:05,600 --> 00:03:12,640
+label phi2. Our goal is to somehow simplify each of these waves into something more intuitive to
+
+32
+00:03:12,640 --> 00:03:19,200
+visualize and work with. It turns out that there's one feature of AC electricity which allows us to do
+
+33
+00:03:19,200 --> 00:03:27,600
+something beautiful. The frequency of all the waveforms is fixed in a steady state AC circuit. In other words,
+
+34
+00:03:27,600 --> 00:03:33,120
+once the circuit is in equilibrium, every voltage and current oscillates with the same frequency,
+
+35
+00:03:33,120 --> 00:03:39,840
+no matter how complicated the circuit is. If you were curious, this frequency is fixed by the AC generator.
+
+36
+00:03:40,960 --> 00:03:46,240
+Either way, the bottom line is that the frequency is not something that distinguishes one waveform from
+
+37
+00:03:46,240 --> 00:03:53,520
+another. So, out of our three variables, we can completely ignore it. Our AC waves therefore only
+
+38
+00:03:53,520 --> 00:04:00,960
+have two parameters, the amplitude and the phase shift. What else has two dimensions? A simple 2D vector.
+
+39
+00:04:03,280 --> 00:04:09,360
+This vector, known as a phasor, can perfectly represent our sine waves. It has a length equal
+
+40
+00:04:09,360 --> 00:04:15,360
+to the wave's amplitude, and an angle equal to the phase shift. Here I've plotted the phasor for the first
+
+41
+00:04:15,360 --> 00:04:21,280
+wave, where the phase shift is zero, so the phasor sits on the positive x-axis. We'll define these axes
+
+42
+00:04:21,280 --> 00:04:28,800
+in a moment. If we rotate this vector anti-clockwise like so, its height on the y-axis perfectly traces out
+
+43
+00:04:28,800 --> 00:04:35,520
+our sine waves. If we plot our second wave, with a different amplitude and phase shift, it is drawn on
+
+44
+00:04:35,520 --> 00:04:43,200
+the graph like so. The tail of the vector always sits at the origin. Once again, if we play our animation,
+
+45
+00:04:43,200 --> 00:04:50,000
+it traces out the second waveform. But technically, we don't even need to worry about time here.
+
+46
+00:04:50,560 --> 00:04:55,600
+When we rotate our two vectors, you can see that they stay in the exact same positions relative to
+
+47
+00:04:55,600 --> 00:05:02,160
+one another. Because their frequencies are the same, time is completely irrelevant. We can fully
+
+48
+00:05:02,160 --> 00:05:08,240
+recreate our waveform as long as we know the amplitude and the phase shift. So why are these
+
+49
+00:05:08,240 --> 00:05:13,360
+phasors useful? Well, it turns out that there are some truly brilliant mathematical shortcuts we can
+
+50
+00:05:13,360 --> 00:05:20,480
+take when writing sine waves like this. Any phasor with a length and an angle is in fact also a number.
+
+51
+00:05:21,200 --> 00:05:28,240
+Specifically, it is a complex number, which has a real part and an imaginary part. The real part is the
+
+52
+00:05:28,240 --> 00:05:35,760
+x-axis on this graph, while the complex part is the y-axis. The complex number, which we'll label j,
+
+53
+00:05:35,760 --> 00:05:41,840
+is the square root of minus 1. Now I'm aware this probably seems like a huge jump, so let's break
+
+54
+00:05:41,840 --> 00:05:47,200
+down why we can do this. If you're not familiar with complex numbers, they are literally just numbers
+
+55
+00:05:47,200 --> 00:05:53,280
+with the square root of minus 1 in them. But they are also two-dimensional numbers. A real number,
+
+56
+00:05:53,280 --> 00:05:59,680
+like our first vector, which has no rotation, lies flat on the real axis. This only has a real part,
+
+57
+00:05:59,680 --> 00:06:06,320
+which we'll label b1. When we introduce a complex part, we are effectively rotating our vector.
+
+58
+00:06:07,280 --> 00:06:15,120
+Our second phaser has a real part b2 and an imaginary part c2. Let's enlarge it so we can clearly see
+
+59
+00:06:15,120 --> 00:06:21,200
+what is going on. The real and imaginary parts relate to the amplitude and phase shift in a very
+
+60
+00:06:21,200 --> 00:06:28,640
+simple way. The real part is simply a times cos phi, while the imaginary part is simply a times sin phi.
+
+61
+00:06:29,760 --> 00:06:34,720
+If we wanted to convert a complex number back to its sinusoidal waveform, we just need to find the
+
+62
+00:06:34,720 --> 00:06:40,400
+magnitude and the angle. The magnitude is simply the square root of the real part squared plus the
+
+63
+00:06:40,400 --> 00:06:46,560
+imaginary part squared, and the angle is simply tan to the minus 1 of the imaginary part over the real part.
+
+64
+00:06:46,560 --> 00:06:52,480
+You can easily derive these results yourself using our previous relations if you're not convinced.
+
+65
+00:06:53,920 --> 00:06:59,040
+Using this, our waveform is simply the magnitude times sin omega t plus the angle.
+
+66
+00:07:00,400 --> 00:07:04,320
+By the way, if we want to reintroduce the time variable into our diagram,
+
+67
+00:07:04,320 --> 00:07:10,080
+we can simply add omega t to the angle. When we show only the phase shift, we are effectively
+
+68
+00:07:10,080 --> 00:07:14,560
+setting time to zero. So the angle at any time is omega t plus phi.
+
+69
+00:07:14,560 --> 00:07:22,800
+When we do this, the real part becomes a cos omega t plus phi, and the imaginary part becomes a sin omega t plus phi.
+
+70
+00:07:23,920 --> 00:07:28,800
+So as you can see, reading the imaginary part of our phaser, with omega t included,
+
+71
+00:07:28,800 --> 00:07:30,960
+is another way of obtaining the waveform.
+
+72
+00:07:33,040 --> 00:07:36,720
+But writing our phaser like this exposes another useful trick we can use.
+
+73
+00:07:37,520 --> 00:07:40,960
+If we write out the complex number in terms of the amplitude and phase shift,
+
+74
+00:07:41,520 --> 00:07:48,640
+then factor out the amplitude, we get in brackets cos omega t plus phi plus j sin omega t plus phi.
+
+75
+00:07:50,160 --> 00:07:55,680
+This can be expressed in a much simpler form, that is e to the j times omega t plus phi.
+
+76
+00:07:55,680 --> 00:08:01,920
+This is Euler's theorem, a truly beautiful piece of mathematics that, if you're not familiar with,
+
+77
+00:08:01,920 --> 00:08:05,200
+I'd recommend looking at the many great videos out there on it already.
+
+78
+00:08:07,040 --> 00:08:10,400
+But with this, we now have an extra way of writing our waveform.
+
+79
+00:08:11,760 --> 00:08:14,960
+Overall, we have three ways of expressing our wave.
+
+80
+00:08:14,960 --> 00:08:20,320
+Firstly, in terms of our amplitude and phase shift, which we can neatly write like this.
+
+81
+00:08:21,600 --> 00:08:25,120
+Secondly, as a complex number written as b plus j times c,
+
+82
+00:08:26,240 --> 00:08:32,880
+which, in terms of a and phi, is just a cos omega t plus phi plus j sin omega t plus phi.
+
+83
+00:08:33,920 --> 00:08:39,680
+And finally, we can write it as an exponential, a e to the j omega t plus phi.
+
+84
+00:08:39,680 --> 00:08:47,600
+So why is all this useful? When calculating AC circuits, we regularly have to add, subtract,
+
+85
+00:08:47,600 --> 00:08:52,240
+multiply, divide, differentiate, and integrate sinusoidal expressions.
+
+86
+00:08:53,840 --> 00:08:58,560
+Converting our sine waves to different mathematical forms make these operations far easier.
+
+87
+00:09:00,240 --> 00:09:05,520
+For addition and subtraction, complex number format is best, because all we have to do is add
+
+88
+00:09:05,520 --> 00:09:10,720
+or subtract the real parts, and add or subtract the complex parts, which are just numbers.
+
+89
+00:09:11,680 --> 00:09:15,440
+This is much easier than trying to add or subtract exponentials, for example.
+
+90
+00:09:17,760 --> 00:09:22,400
+For multiplication and division, we can use polar format, where we can use the following
+
+91
+00:09:22,400 --> 00:09:28,080
+mathematical shortcuts. If we multiply two phases, we simply multiply their amplitudes
+
+92
+00:09:28,080 --> 00:09:34,160
+and sum the phase shifts. If we divide two phases, we just divide the first amplitude by the second,
+
+93
+00:09:34,160 --> 00:09:40,000
+and subtract the second phase shift from the first. It's also pretty easy to do these operations in
+
+94
+00:09:40,000 --> 00:09:46,720
+exponential format as well. Lastly, for differentiation and integration with respect to time,
+
+95
+00:09:46,720 --> 00:09:52,640
+we use exponential format. Taking the derivative of the exponential just means taking the prefactor
+
+96
+00:09:52,640 --> 00:10:00,000
+of t out front, which is always j times omega. For integration, which is very similar, we just divide
+
+97
+00:10:00,000 --> 00:10:07,520
+by j times omega. So with this toolbox, we now have everything we need to deal with steady-state AC
+
+98
+00:10:07,520 --> 00:10:13,520
+circuits. These three ways of expressing sinusoidal waveforms apply to voltages and currents in any
+
+99
+00:10:13,520 --> 00:10:20,560
+steady-state AC circuit, where the frequency omega is the same for everything. In the next video,
+
+100
+00:10:20,560 --> 00:10:26,320
+we'll begin looking at how to solve AC circuits containing resistors, capacitors, and inductors,
+
+101
+00:10:26,320 --> 00:10:33,440
+for which phases will be essential. Specifically, we'll introduce a new concept known as impedance,
+
+102
+00:10:33,440 --> 00:10:38,800
+which is the AC equivalent of resistance, as well as a more general form of Ohm's law that is
+
+103
+00:10:38,800 --> 00:10:45,200
+exclusive to AC circuits. By the way, I will soon be releasing practice problems for this video on the
+
+104
+00:10:45,200 --> 00:10:52,320
+Free DecipherPhysics iOS app, which already contains practice problems on capacitors and GCSE physics.
+
+105
+00:10:52,320 --> 00:11:01,440
+Thanks for watching.
+

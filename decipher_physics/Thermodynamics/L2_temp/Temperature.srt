@@ -1,0 +1,468 @@
+1
+00:00:00,000 --> 00:00:04,840
+If you leave a warm cup of coffee in a cold room, something very predictable happens.
+
+2
+00:00:05,500 --> 00:00:10,140
+It cools down, until eventually it settles and doesn't change any further.
+
+3
+00:00:11,140 --> 00:00:15,760
+If we were to measure how warm our coffee was over time, we'd probably see a graph like this.
+
+4
+00:00:16,820 --> 00:00:19,100
+The warmth decreases, then stays constant.
+
+5
+00:00:20,140 --> 00:00:24,200
+It doesn't keep cooling down, and it never spontaneously heats back up.
+
+6
+00:00:25,340 --> 00:00:29,720
+Now this already raises some important questions, like why isn't this process reversible?
+
+7
+00:00:30,000 --> 00:00:32,200
+And why can't the coffee just stay warm?
+
+8
+00:00:33,000 --> 00:00:35,960
+Over the course of this series, we are going to answer these questions,
+
+9
+00:00:36,420 --> 00:00:41,760
+but before we can explain why this happens, we need to be much more precise about what is happening.
+
+10
+00:00:42,880 --> 00:00:47,380
+Because right now, all we're really saying is that the coffee feels warm or cold.
+
+11
+00:00:48,120 --> 00:00:48,960
+But what does that mean?
+
+12
+00:00:49,580 --> 00:00:50,880
+Is warmth something we can measure?
+
+13
+00:00:51,340 --> 00:00:52,860
+Something that belongs to the coffee itself?
+
+14
+00:00:53,160 --> 00:00:55,300
+Or is it just the sensation we experience?
+
+15
+00:00:56,100 --> 00:00:59,140
+And if it is something real, how do we know it's consistent?
+
+16
+00:01:00,000 --> 00:01:04,260
+How do you know that what feels warm to you is the same as what feels warm to someone else?
+
+17
+00:01:05,220 --> 00:01:10,860
+So before we explain why systems like this change, we need to answer a simpler, more fundamental question.
+
+18
+00:01:11,340 --> 00:01:13,240
+That is, what is temperature?
+
+19
+00:01:14,420 --> 00:01:18,540
+It turns out that there are actually three main approaches to defining what temperature is.
+
+20
+00:01:19,280 --> 00:01:23,160
+The thermodynamics version, the statistical physics version involving particles,
+
+21
+00:01:23,160 --> 00:01:26,380
+and also the entropy version, which is more advanced.
+
+22
+00:01:27,140 --> 00:01:34,420
+In this video, we are going to discuss the first approach, which is by far the simplest and is essential for even attempting the others.
+
+23
+00:01:35,080 --> 00:01:39,380
+We are going to show that temperature is a real, measurable property of everything around you,
+
+24
+00:01:39,660 --> 00:01:42,740
+and do so without talking about atoms or molecules.
+
+25
+00:01:42,740 --> 00:01:48,940
+To do this, we are going to take everyday observations like this one, and turn them into something precise.
+
+26
+00:01:49,860 --> 00:01:55,200
+We will define what it really means for systems that stop changing, a state known as thermal equilibrium,
+
+27
+00:01:55,760 --> 00:02:00,040
+and from that, build a definition of temperature that has nothing to do with human perception.
+
+28
+00:02:00,040 --> 00:02:07,040
+In doing so, we will uncover the zeroth law of thermodynamics, which is foundational for all the other laws.
+
+29
+00:02:08,200 --> 00:02:13,900
+By the end, temperature will be something we can measure consistently, no matter who or what is doing the measuring.
+
+30
+00:02:15,780 --> 00:02:17,920
+So let's start with a simple observation.
+
+31
+00:02:18,800 --> 00:02:23,160
+Instead of the coffee example, let's take two solid objects, say, blocks of iron.
+
+32
+00:02:23,800 --> 00:02:25,980
+One feels warm, and the other feels cold.
+
+33
+00:02:26,580 --> 00:02:29,620
+If we bring them into contact, something very predictable happens.
+
+34
+00:02:30,040 --> 00:02:33,440
+The warmer block cools down, and the cooler block warms up.
+
+35
+00:02:34,540 --> 00:02:38,560
+This continues for a short while, until, eventually, nothing changes any further.
+
+36
+00:02:39,400 --> 00:02:42,040
+This is just like what we saw with the coffee in its surroundings.
+
+37
+00:02:43,160 --> 00:02:46,120
+So before we try and define what this warm or cold feeling is,
+
+38
+00:02:46,620 --> 00:02:49,760
+we can at least say that it always seems to settle over time.
+
+39
+00:02:50,580 --> 00:02:55,500
+If we left these two blocks alone, completely undisturbed, they would simply remain like this.
+
+40
+00:02:56,580 --> 00:02:59,720
+We have a special name for this state, thermal equilibrium.
+
+41
+00:03:00,040 --> 00:03:04,960
+The word thermal comes from the ancient Greek term thermos, and it just means warmth.
+
+42
+00:03:05,800 --> 00:03:08,640
+Equilibrium is just a fancy term for a state of balance.
+
+43
+00:03:09,920 --> 00:03:13,640
+So before moving further, let's be precise about what we mean here.
+
+44
+00:03:14,300 --> 00:03:19,020
+When we say two objects, or more generally, two systems, are in thermal equilibrium,
+
+45
+00:03:19,020 --> 00:03:21,960
+we don't mean they just feel the same to us.
+
+46
+00:03:22,800 --> 00:03:26,020
+Instead, we're describing what happens when we bring them into contact.
+
+47
+00:03:26,900 --> 00:03:30,800
+If we bring two systems together, and one warms up while the other cools down,
+
+48
+00:03:31,300 --> 00:03:32,900
+then clearly something is changing.
+
+49
+00:03:33,580 --> 00:03:39,120
+But if we leave them long enough, we reach a point where neither system warms up or cools down any further.
+
+50
+00:03:39,120 --> 00:03:41,680
+Now the systems are in thermal equilibrium.
+
+51
+00:03:42,920 --> 00:03:43,900
+So what decides this?
+
+52
+00:03:44,740 --> 00:03:48,080
+Why do some pairs of systems change while others are already settled?
+
+53
+00:03:49,000 --> 00:03:52,360
+There must be something about the objects themselves that determines this.
+
+54
+00:03:53,040 --> 00:03:57,800
+This must be independent of whether we interact with them ourselves to feel how warm they are.
+
+55
+00:03:58,660 --> 00:04:00,780
+We have a name for this something, temperature.
+
+56
+00:04:01,780 --> 00:04:06,040
+If the two systems aren't in equilibrium, we say their temperatures are different.
+
+57
+00:04:06,720 --> 00:04:09,380
+And if nothing happens, we say they are equal.
+
+58
+00:04:10,080 --> 00:04:12,080
+But there is still one hole in our story.
+
+59
+00:04:12,880 --> 00:04:14,680
+We don't know that temperature is consistent.
+
+60
+00:04:15,660 --> 00:04:21,160
+Sure, in our minds, we can think of a warmth scale, i.e. some things feel warmer than others.
+
+61
+00:04:21,860 --> 00:04:25,740
+But how can we show that temperature is a measurable scale like this?
+
+62
+00:04:25,740 --> 00:04:28,060
+Well, it's actually very simple.
+
+63
+00:04:28,900 --> 00:04:30,560
+We just need more than two objects.
+
+64
+00:04:31,480 --> 00:04:38,220
+We just need a third reference point that allows us to measure the temperature of the first two objects without bringing them into contact.
+
+65
+00:04:39,240 --> 00:04:44,080
+If we bring the third object into contact with the first, we will see them go to thermal equilibrium.
+
+66
+00:04:45,160 --> 00:04:49,340
+Imagine now we brought the third object toward the second object, and nothing changed.
+
+67
+00:04:50,040 --> 00:04:52,680
+That would mean they are in thermal equilibrium also.
+
+68
+00:04:52,680 --> 00:04:58,120
+So the third object is now in thermal equilibrium with the first object and the second.
+
+69
+00:04:59,040 --> 00:05:02,840
+This means that the first object must also be in equilibrium with the second.
+
+70
+00:05:03,640 --> 00:05:08,180
+This might seem like a small detail, but we have been able to do something very important here.
+
+71
+00:05:09,020 --> 00:05:14,380
+We can say that first and second objects have the same temperature without even bringing them into contact.
+
+72
+00:05:14,380 --> 00:05:21,140
+This might seem ridiculously obvious, but this ensures that temperature can be compared in a consistent way.
+
+73
+00:05:22,340 --> 00:05:26,000
+This statement is also known as the zeroth law of thermodynamics.
+
+74
+00:05:27,380 --> 00:05:29,720
+Now I'm aware this still feels a bit vague and technical.
+
+75
+00:05:30,680 --> 00:05:38,040
+After all, how do we even know whether the two systems are in thermal equilibrium without doing it by feel, which is obviously not reliable?
+
+76
+00:05:38,040 --> 00:05:42,060
+Well, for this, we actually need a little more physics first.
+
+77
+00:05:42,860 --> 00:05:47,220
+It turns out that there are quite a few things in nature that directly correlate with temperature.
+
+78
+00:05:48,280 --> 00:05:52,800
+A thermometer is basically anything that responds to temperature in a clearly visible way.
+
+79
+00:05:53,900 --> 00:05:56,960
+The most common kind is a liquid metal, mercury, in a tube.
+
+80
+00:05:58,020 --> 00:06:02,560
+In warmer environments, the mercury expands, and in colder environments, it contracts.
+
+81
+00:06:02,560 --> 00:06:05,800
+This is something we can observe with the naked eye.
+
+82
+00:06:06,940 --> 00:06:10,120
+So if we use the thermometer as our first system in our example,
+
+83
+00:06:10,880 --> 00:06:16,640
+we could bring it to the first object, watch the mercury expand until it settles, and stops expanding further.
+
+84
+00:06:17,420 --> 00:06:21,920
+We could then bring the thermometer to the second object, and, if the mercury doesn't change,
+
+85
+00:06:22,260 --> 00:06:27,580
+we know that the first and second objects are in thermal equilibrium, and therefore the same temperature.
+
+86
+00:06:27,580 --> 00:06:32,000
+We can also turn temperature into a precise number scale.
+
+87
+00:06:32,900 --> 00:06:36,020
+Over the last few centuries, there have been several attempts to do this.
+
+88
+00:06:36,820 --> 00:06:41,580
+First, Fahrenheit decided that the lowest temperature was the freezing point of salt water.
+
+89
+00:06:42,620 --> 00:06:48,940
+Later, Celsius set 0 degrees to the freezing point of water, and 100 degrees to the boiling point of water.
+
+90
+00:06:48,940 --> 00:06:55,360
+Finally, 100 years later, Lord Kelvin realised that, if you extrapolate how gases behave,
+
+91
+00:06:55,680 --> 00:07:00,040
+there is a lowest possible temperature at around minus 273 degrees Celsius.
+
+92
+00:07:01,020 --> 00:07:03,380
+He used this to define absolute zero.
+
+93
+00:07:04,540 --> 00:07:07,720
+All of these scales are still used to this day in different circumstances.
+
+94
+00:07:09,040 --> 00:07:13,620
+By the way, if you're enjoying this video, check out the Decipher Physics app and website,
+
+95
+00:07:13,880 --> 00:07:17,180
+which have interactive lessons and practice questions for this video and others.
+
+96
+00:07:17,180 --> 00:07:19,280
+It's completely free to use.
+
+97
+00:07:20,140 --> 00:07:22,200
+So let's make clear what we've learnt in this video.
+
+98
+00:07:23,180 --> 00:07:27,060
+Firstly, we've seen that systems evolve toward thermal equilibrium in nature.
+
+99
+00:07:28,120 --> 00:07:31,000
+Thermal equilibrium occurs when two systems remain settled.
+
+100
+00:07:31,920 --> 00:07:33,840
+Their level of warmth doesn't change further.
+
+101
+00:07:35,060 --> 00:07:37,880
+We then made a proper description of what this warmth is.
+
+102
+00:07:38,800 --> 00:07:43,500
+Instead of just being something we feel, it is a property belonging to the materials themselves.
+
+103
+00:07:44,540 --> 00:07:45,980
+We call this property temperature.
+
+104
+00:07:45,980 --> 00:07:50,480
+If two objects are in thermal equilibrium, they have the same temperature.
+
+105
+00:07:51,480 --> 00:07:54,400
+We then showed, using the zeroth law of thermodynamics,
+
+106
+00:07:54,980 --> 00:07:57,820
+that temperature is a consistent quantity throughout the universe.
+
+107
+00:07:58,620 --> 00:08:02,760
+We can compare the temperature of one object to another without having to bring them into contact.
+
+108
+00:08:02,760 --> 00:08:08,260
+Finally, we gave a brief overview of how we can use this practically ourselves,
+
+109
+00:08:08,260 --> 00:08:12,740
+such as measuring how much mercury expands as a measure of temperature,
+
+110
+00:08:13,180 --> 00:08:15,920
+and introducing a few temperature scales that have been made.
+
+111
+00:08:16,480 --> 00:08:19,660
+But there are still many questions for what is actually going on here.
+
+112
+00:08:19,660 --> 00:08:25,160
+Firstly, what is actually happening when we bring hot and cold objects close to each other?
+
+113
+00:08:26,160 --> 00:08:28,080
+What is happening as they reach equilibrium?
+
+114
+00:08:28,900 --> 00:08:32,660
+Clearly, something is flowing between the objects which we haven't yet explored.
+
+115
+00:08:33,660 --> 00:08:38,160
+In the next video, we're going to introduce a new type of energy specific to temperature.
+
+116
+00:08:38,160 --> 00:08:40,580
+We call this type of energy heat.
+
+117
+00:08:40,580 --> 00:08:42,080
+Thanks for watching.
+

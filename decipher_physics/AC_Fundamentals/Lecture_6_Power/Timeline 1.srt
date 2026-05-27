@@ -1,0 +1,756 @@
+1
+00:00:00,000 --> 00:00:03,400
+In a DC circuit, calculating power is simple.
+
+2
+00:00:04,220 --> 00:00:09,360
+We have a constant voltage, a constant current, and therefore a constant power over time.
+
+3
+00:00:10,340 --> 00:00:13,260
+But in AC circuits, things get weird.
+
+4
+00:00:14,120 --> 00:00:19,740
+With a sinusoidal voltage, we get a sinusoidal current which leads to a changing power over time.
+
+5
+00:00:20,760 --> 00:00:25,540
+And sometimes, if our current becomes out of phase, the power can even become negative.
+
+6
+00:00:25,540 --> 00:00:33,040
+In fact, when we connect a pure capacitor or inductor to an AC source, we see exactly this.
+
+7
+00:00:34,000 --> 00:00:38,620
+Current flows, the generator does work, but the average power is exactly zero.
+
+8
+00:00:39,820 --> 00:00:42,880
+Every joule we put in gets sent straight back by the circuit.
+
+9
+00:00:44,080 --> 00:00:45,880
+So what's actually going on here?
+
+10
+00:00:46,820 --> 00:00:49,720
+What would cause energy to go back and forth like this?
+
+11
+00:00:50,720 --> 00:00:58,340
+Furthermore, if this energy is being sent back to us, how do we distinguish between it and the power that's actually being used?
+
+12
+00:00:59,580 --> 00:01:04,460
+Well, this is exactly why AC circuit theory introduces three different types of power.
+
+13
+00:01:05,100 --> 00:01:07,940
+Real power, reactive power, and apparent power.
+
+14
+00:01:08,620 --> 00:01:12,260
+If you've studied these before, you've probably seen equations like these.
+
+15
+00:01:13,100 --> 00:01:15,040
+Or the famous power triangle.
+
+16
+00:01:15,040 --> 00:01:23,220
+But for many students, these formulas feel like something you just memorise, rather than something that actually makes sense.
+
+17
+00:01:24,020 --> 00:01:31,780
+So in this video, we're going to rebuild the idea of power in AC circuits from the ground up, using both physical intuition and mathematics.
+
+18
+00:01:33,140 --> 00:01:40,040
+Firstly, we'll briefly recap what electrical power is, then derive the idea of instantaneous power for AC circuits.
+
+19
+00:01:40,040 --> 00:01:50,040
+Then, we'll look at what happens in circuits containing resistors, capacitors, and inductors, and see why the concept of average power naturally emerges.
+
+20
+00:01:51,100 --> 00:02:01,400
+From there, we'll generalise the results for any AC circuits, which will reveal the origin of the power factor, and show why it depends on the phase difference between voltage and current.
+
+21
+00:02:01,400 --> 00:02:09,500
+Finally, we'll introduce real, reactive, and apparent power, and see how they combine to form the power triangle.
+
+22
+00:02:10,080 --> 00:02:17,980
+By the end, you won't just know the formulas, but understand what they physically represent, and why they appear naturally in AC circuits.
+
+23
+00:02:18,960 --> 00:02:22,080
+So let's begin with a very quick recap of some fundamentals.
+
+24
+00:02:23,440 --> 00:02:27,860
+Power, in any context, is the rate of change of energy, U, with time.
+
+25
+00:02:27,860 --> 00:02:30,420
+Power, electrical energy has two forms.
+
+26
+00:02:31,140 --> 00:02:38,160
+When it is static, it exists as electromagnetic fields, and to move electrical energy, we just move charge around.
+
+27
+00:02:39,140 --> 00:02:44,880
+For example, in this DC capacitor circuit, energy is stored in the capacitor as an electric field.
+
+28
+00:02:46,360 --> 00:02:50,560
+This field could only be created by charges moving through the circuit to the plate.
+
+29
+00:02:51,780 --> 00:02:55,920
+To move charges, there has to be a voltage, which the battery provides.
+
+30
+00:02:55,920 --> 00:03:03,100
+The change in electrical energy during all this is simply the charge times the voltage it was moved through.
+
+31
+00:03:04,100 --> 00:03:11,880
+We can say that the change in energy, DU, is equal to the voltage at any time, V, multiplied by the small amount of charge, DQ.
+
+32
+00:03:13,480 --> 00:03:16,620
+The power is how much energy is moved per second.
+
+33
+00:03:17,580 --> 00:03:22,180
+This is just DU by DT, which we can see is equal to V times DQ by DT.
+
+34
+00:03:22,180 --> 00:03:28,780
+Of course, the flow of charge with time is the electric current, so the power is simply V times I.
+
+35
+00:03:30,320 --> 00:03:39,200
+In an AC circuit, nothing changes except V and I are continuously varying with time, so, as you'd expect, the power also varies with time.
+
+36
+00:03:39,200 --> 00:03:45,700
+We call this power the instantaneous power in AC circuits, because it tells us the power at each moment.
+
+37
+00:03:47,200 --> 00:03:51,340
+Before dealing with this example, let's go to a simpler one, with only a resistor.
+
+38
+00:03:52,620 --> 00:03:55,280
+In this case, the current and the voltage are in phase.
+
+39
+00:03:55,280 --> 00:03:59,900
+If we plot the product of these two curves, we get this for the power.
+
+40
+00:04:01,240 --> 00:04:06,400
+It makes sense that the power is always above zero, as the resistor is constantly dissipating heat.
+
+41
+00:04:07,400 --> 00:04:12,320
+Specifically, this power graph is V0 I0 sin squared omega t.
+
+42
+00:04:13,260 --> 00:04:15,420
+But this isn't particularly useful on its own.
+
+43
+00:04:16,200 --> 00:04:19,600
+What we really want to know is the average power dissipated by our circuit.
+
+44
+00:04:19,600 --> 00:04:24,760
+Looking at our power curve, you can probably guess that the average is around here.
+
+45
+00:04:25,720 --> 00:04:27,760
+We'll see how to calculate this in a moment.
+
+46
+00:04:28,900 --> 00:04:33,500
+For now, let's just appreciate that the average is going to be a positive value above zero.
+
+47
+00:04:35,060 --> 00:04:38,300
+But let's see what happens when we replace our resistor with a capacitor.
+
+48
+00:04:38,300 --> 00:04:45,600
+As we saw in the last part, I is c dv by dt, so the current expression changes like so,
+
+49
+00:04:46,320 --> 00:04:48,820
+where there is now a phase shift of 90 degrees.
+
+50
+00:04:49,780 --> 00:04:55,040
+If we now plot the power, we actually get a sinusoidal curve with twice the frequency.
+
+51
+00:04:56,280 --> 00:04:59,700
+Here, we see that the power dips below zero for half of the time.
+
+52
+00:05:00,560 --> 00:05:04,540
+So in fact, we can immediately observe that the average power is zero.
+
+53
+00:05:06,140 --> 00:05:07,320
+Why is this happening?
+
+54
+00:05:07,320 --> 00:05:10,880
+Well, for any moment the capacitor has an electric field,
+
+55
+00:05:11,280 --> 00:05:15,520
+there must be energy stored in the capacitor, because an electric field stores energy.
+
+56
+00:05:16,560 --> 00:05:19,780
+But the electric field can also diminish during the AC cycle.
+
+57
+00:05:20,500 --> 00:05:25,600
+If the electric field is ever diminishing, it means energy is flowing out of the capacitor.
+
+58
+00:05:26,840 --> 00:05:29,600
+In this circuit, as there is nowhere else the energy can go,
+
+59
+00:05:30,220 --> 00:05:32,180
+it must be flowing back into the source.
+
+60
+00:05:33,200 --> 00:05:35,860
+This is what is happening when we have this negative power.
+
+61
+00:05:35,860 --> 00:05:40,000
+Our source is actually gaining energy at these points in the cycle.
+
+62
+00:05:41,240 --> 00:05:44,540
+So in fact, overall, no energy is gained or lost.
+
+63
+00:05:45,360 --> 00:05:47,100
+The average power is exactly zero.
+
+64
+00:05:48,120 --> 00:05:52,100
+By the way, this is the equation we get for the power curve, which we'll derive later.
+
+65
+00:05:52,100 --> 00:05:56,820
+For an inductor, we get a very similar scenario.
+
+66
+00:05:57,760 --> 00:06:00,920
+In this case, the current lags the voltage by 90 degrees,
+
+67
+00:06:01,300 --> 00:06:04,960
+because the magnetic field in the inductor takes time to grow and collapse.
+
+68
+00:06:04,960 --> 00:06:10,300
+Just like the electric field in the capacitor, this magnetic field stores energy.
+
+69
+00:06:11,340 --> 00:06:16,160
+As you could guess, we once again see a sinusoidal power, where the average is zero.
+
+70
+00:06:17,440 --> 00:06:21,880
+As the current grows, the magnetic field is being formed, so the power is positive,
+
+71
+00:06:22,340 --> 00:06:26,960
+and when the field diminishes, the power is negative, as energy is leaving the field.
+
+72
+00:06:26,960 --> 00:06:31,440
+For an inductor, the equation for power can be written like so.
+
+73
+00:06:34,560 --> 00:06:39,040
+Before delving deeper into this, let's see exactly how we can find the average power.
+
+74
+00:06:40,000 --> 00:06:43,360
+We'll use the resistor circuit as it has a non-zero average.
+
+75
+00:06:43,360 --> 00:06:49,620
+Mathematically, to take the average of any waveform, we can integrate over one wave period,
+
+76
+00:06:49,780 --> 00:06:53,960
+which has a time period capital T, equal to 2 pi over omega,
+
+77
+00:06:54,460 --> 00:06:57,500
+and then divide the integral through by that time period.
+
+78
+00:06:58,840 --> 00:07:01,520
+Substituting in our power formula, we get the following.
+
+79
+00:07:02,640 --> 00:07:09,200
+If we take the constants out front, we get the integral of sine squared omega T, from 0 to capital T.
+
+80
+00:07:09,200 --> 00:07:14,840
+The answer to this, which you can prove yourself, is exactly one-half.
+
+81
+00:07:16,080 --> 00:07:18,180
+So this is our resulting power expression.
+
+82
+00:07:18,880 --> 00:07:22,960
+If you watched part 3 of this series, you will know that we already did this derivation,
+
+83
+00:07:23,480 --> 00:07:28,180
+and realised that it matches our DC power expression besides this factor of 2.
+
+84
+00:07:29,280 --> 00:07:34,620
+To recreate our DC expressions, we just substitute in the root mean square voltage and current,
+
+85
+00:07:35,080 --> 00:07:37,380
+instead of our maximums, V0 and R0.
+
+86
+00:07:37,380 --> 00:07:42,340
+The root mean squares are literally the maximum divided by square root 2.
+
+87
+00:07:42,760 --> 00:07:46,720
+So, in our power expression, we now recreate the DC expression.
+
+88
+00:07:48,180 --> 00:07:52,320
+I know this seems a bit random, but we'll see later that this makes the maths much easier.
+
+89
+00:07:53,580 --> 00:07:55,860
+Either way, this is our average power.
+
+90
+00:07:57,040 --> 00:08:00,720
+But what happens in a more complex system, like this RLC circuit?
+
+91
+00:08:00,720 --> 00:08:05,320
+How do we find the average power for any system, from the current and voltage?
+
+92
+00:08:06,600 --> 00:08:11,060
+Well, no matter what goes on in the circuit, we know that the voltage source is the same.
+
+93
+00:08:12,080 --> 00:08:15,300
+As for the current, we'll just draw in an arbitrary one for now.
+
+94
+00:08:15,300 --> 00:08:21,360
+We know it must be a sinusoid, with frequency omega, but we don't know the amplitude or the phase shift.
+
+95
+00:08:22,720 --> 00:08:25,480
+These are the only two things that vary depending on the circuit.
+
+96
+00:08:26,120 --> 00:08:27,860
+We discussed this in the previous part.
+
+97
+00:08:27,860 --> 00:08:36,880
+If we try and calculate instantaneous power now, we get this rather ugly expression, which is not convenient for calculating the average.
+
+98
+00:08:36,880 --> 00:08:44,720
+But, using some trig identities, like so, in a clever way, we can get a much neater expression.
+
+99
+00:08:45,760 --> 00:08:53,360
+In this identity, if we let a equal omega t, and b equal omega t plus phi, we can rewrite our power like so.
+
+100
+00:08:54,000 --> 00:09:00,280
+Where we have v0, i0 over 2, times cos phi, minus cos 2 omega t plus phi.
+
+101
+00:09:00,280 --> 00:09:07,400
+I'm aware this now looks even more complicated, but it turns out that the average is in fact very simple.
+
+102
+00:09:08,360 --> 00:09:15,960
+If we average over time, we only have to look to this cosine 2 omega t part, as it is the only bit that changes with time.
+
+103
+00:09:17,240 --> 00:09:20,280
+Best of all, the average of any cosine function is zero.
+
+104
+00:09:21,080 --> 00:09:27,800
+So this part of our equation completely cancels out, and we are left with i0, v0, over 2, times cos phi.
+
+105
+00:09:27,800 --> 00:09:33,640
+Once again, we'll get rid of this factor of 2 by rewriting it in terms of the RMS values.
+
+106
+00:09:35,080 --> 00:09:41,160
+So in fact, the only difference between our resistor circuits and the general equation is this cosine of phi.
+
+107
+00:09:42,920 --> 00:09:44,600
+So where does this come from exactly?
+
+108
+00:09:45,400 --> 00:09:50,360
+Well, let's look again to our plot of the current, and see what happens as we gradually vary the phase shift.
+
+109
+00:09:50,360 --> 00:09:57,800
+At zero phase shift, we get a completely positive power curve, where our average is above zero.
+
+110
+00:09:58,680 --> 00:10:02,840
+Using our formula, we see this is equal to iRMS times vRMS.
+
+111
+00:10:04,120 --> 00:10:07,240
+Now, let's vary the phase shift gradually towards 90.
+
+112
+00:10:08,280 --> 00:10:13,400
+When we do this, we see that the power becomes sinusoidal, and the average drops to zero.
+
+113
+00:10:13,400 --> 00:10:17,480
+The key point is, everything depends on the phase shift.
+
+114
+00:10:18,440 --> 00:10:25,800
+We define cos phi as the power factor, as it determines exactly how much of the input power is actually being used.
+
+115
+00:10:27,080 --> 00:10:30,840
+If phi is 90 or minus 90, the average power drops to zero.
+
+116
+00:10:31,800 --> 00:10:38,440
+Meanwhile, if the phase shift goes to zero, cos phi is maximized, so the average power becomes its maximum.
+
+117
+00:10:38,440 --> 00:10:47,720
+The maximum power case directly corresponds to a purely resistive circuit, while the zero power corresponds to a capacitor or inductor circuit.
+
+118
+00:10:48,840 --> 00:10:50,760
+But this raises an interesting question.
+
+119
+00:10:51,640 --> 00:10:58,440
+Here the power is zero for capacitors and inductors, but we still know the electric and magnetic fields are growing and collapsing.
+
+120
+00:10:59,560 --> 00:11:01,640
+So how do we take into account that effect?
+
+121
+00:11:02,680 --> 00:11:07,720
+After all, power is still flowing from the source to the fields, even if it flows back.
+
+122
+00:11:07,720 --> 00:11:12,120
+For this, we need some more specific definitions of power.
+
+123
+00:11:13,560 --> 00:11:18,200
+Firstly, the average power we've calculated, we'll call the real power, P.
+
+124
+00:11:19,320 --> 00:11:21,560
+It is the power dissipated by the circuit.
+
+125
+00:11:22,680 --> 00:11:28,840
+I've colour-coded this purple for reasons we'll see in a moment, but to be clear, this is the same as the average power.
+
+126
+00:11:29,960 --> 00:11:36,680
+However, to consider the power going in and out of fields, we'll define a separate quantity, the reactive power, Q.
+
+127
+00:11:38,280 --> 00:11:45,560
+And finally, to put it all together, we'll define the apparent power, S, which is the total power put into the system by the source.
+
+128
+00:11:47,160 --> 00:11:51,480
+We already know the real power is IV cos phi, but what are the others?
+
+129
+00:11:51,480 --> 00:11:56,520
+Well, as we know, all the power is real if phi is zero.
+
+130
+00:11:57,160 --> 00:12:03,480
+So the maximum power, which must be equal to the apparent power, is simply V RMS times IRMS.
+
+131
+00:12:03,480 --> 00:12:11,160
+For the reactive power, we know it is equal to the apparent power when phi is 90 or minus 90.
+
+132
+00:12:12,120 --> 00:12:17,960
+Logically, the only expression that would match this result would be IRMS V RMS times sine of phi.
+
+133
+00:12:17,960 --> 00:12:22,680
+So all in all, we have three types of power in AC circuits.
+
+134
+00:12:23,800 --> 00:12:26,760
+You might already be able to see how these quantities link together.
+
+135
+00:12:27,960 --> 00:12:33,080
+In the previous part, we defined impedance as the total circuit opposition to current flowing.
+
+136
+00:12:33,080 --> 00:12:37,800
+This is considered two parts, a resistance and a reactance.
+
+137
+00:12:39,080 --> 00:12:44,200
+These relate to one another like so, making up a neat triangle on the real and imaginary axes.
+
+138
+00:12:44,200 --> 00:12:50,280
+The magnitude of impedance, Z squared, is simply R squared plus X squared,
+
+139
+00:12:50,280 --> 00:12:54,680
+and in complex number form, Z can be written as R plus J times X.
+
+140
+00:12:56,200 --> 00:12:59,720
+The angle between impedance and resistance is phi, the phase shift.
+
+141
+00:13:01,000 --> 00:13:04,040
+If you're unsure of any of this, do check out my previous video.
+
+142
+00:13:05,960 --> 00:13:09,960
+It turns out that our three power expressions work in the exact same way.
+
+143
+00:13:09,960 --> 00:13:17,240
+If we calculated P squared, Q squared, and S squared, you'll see that the equations match up like so,
+
+144
+00:13:17,960 --> 00:13:20,920
+such as S squared is equal to P squared plus Q squared.
+
+145
+00:13:22,120 --> 00:13:25,640
+So just like impedance, the powers make up a right angle triangle.
+
+146
+00:13:26,760 --> 00:13:32,200
+Best of all, these two triangles have the same angle, phi, the phase difference between the voltage
+
+147
+00:13:32,200 --> 00:13:38,680
+and current. Just like the impedance, we can write the apparent power as a complex number as well.
+
+148
+00:13:39,320 --> 00:13:42,840
+This complex number, of course, has a real part equal to the real power,
+
+149
+00:13:42,840 --> 00:13:45,480
+and an imaginary part equal to the reactive power.
+
+150
+00:13:47,480 --> 00:13:49,480
+There's one more brilliant trick we can do here.
+
+151
+00:13:50,520 --> 00:13:55,400
+As we saw last time, the impedance allows us to make an AC version of Ohm's law,
+
+152
+00:13:55,400 --> 00:13:57,240
+which is V equals I times Z.
+
+153
+00:13:58,600 --> 00:14:03,080
+We'll use RMS current and voltage, so we can substitute this into our power equations.
+
+154
+00:14:03,080 --> 00:14:09,960
+Firstly, we can write the apparent power, which is just I times V, as I RMS squared Z.
+
+155
+00:14:11,160 --> 00:14:19,080
+For the real power, IV cos phi, we can replace V with I times Z, and then replace cos phi with R over Z,
+
+156
+00:14:19,080 --> 00:14:23,480
+because cos phi is just the adjacent over the hypotenuse in our power triangle.
+
+157
+00:14:23,480 --> 00:14:26,600
+We can then simplify this to I squared R.
+
+158
+00:14:27,800 --> 00:14:31,240
+Finally, we can do something similar with the reactive power,
+
+159
+00:14:31,240 --> 00:14:35,800
+where we replace sin phi with X over Z, which yields I squared X.
+
+160
+00:14:37,240 --> 00:14:40,440
+Do pause the video and convince yourself of this if you're not sure.
+
+161
+00:14:40,440 --> 00:14:45,160
+So in fact, we can use our basic DC expressions for the power,
+
+162
+00:14:45,800 --> 00:14:49,560
+and we can convert between our impedance triangle and our power triangle,
+
+163
+00:14:49,560 --> 00:14:52,360
+by simply multiplying by I RMS squared.
+
+164
+00:14:53,320 --> 00:14:56,600
+It really is quite beautiful how neatly everything fits together.
+
+165
+00:14:58,600 --> 00:15:00,600
+So let's now summarize everything we've learnt.
+
+166
+00:15:01,560 --> 00:15:06,280
+In any circuit, the instantaneous power is simply the voltage multiplied by the current.
+
+167
+00:15:06,280 --> 00:15:13,240
+In AC circuits, both of these are constantly changing, so the power is also constantly changing.
+
+168
+00:15:14,440 --> 00:15:17,960
+A more useful quantity, therefore, is the average power,
+
+169
+00:15:17,960 --> 00:15:21,080
+which tells us how much energy is actually being consumed.
+
+170
+00:15:22,360 --> 00:15:27,960
+For any steady state AC circuits, this turns out to be V RMS I RMS cos phi.
+
+171
+00:15:29,480 --> 00:15:34,680
+We call this the real power, because it represents the energy that is permanently dissipated by the circuit.
+
+172
+00:15:35,640 --> 00:15:41,080
+To represent the power that is not lost, i.e., that which flows in and out of capacitors and inductors,
+
+173
+00:15:41,720 --> 00:15:45,880
+we use reactive power, equals V RMS I RMS sin phi.
+
+174
+00:15:47,240 --> 00:15:50,280
+Together, these combine to give the apparent power,
+
+175
+00:15:50,280 --> 00:15:54,440
+the total electrical activity in the circuits, V RMS I RMS.
+
+176
+00:15:55,960 --> 00:16:01,000
+These three quantities form the power triangle, where S squared equals P squared plus Q squared.
+
+177
+00:16:01,000 --> 00:16:06,520
+This triangle has the exact same angle as the impedance triangle,
+
+178
+00:16:06,520 --> 00:16:09,080
+which is the phase difference between current and voltage.
+
+179
+00:16:10,520 --> 00:16:16,040
+Finally, using the AC form of Ohm's law, we can rewrite the powers in an even neater form.
+
+180
+00:16:16,040 --> 00:16:22,600
+I squared R for the real power, I squared X for the reactive power, and I squared Z for the apparent power.
+
+181
+00:16:24,520 --> 00:16:30,120
+And with that, we now have a complete physical picture of how energy moves through AC circuits.
+
+182
+00:16:30,920 --> 00:16:35,240
+But there's one more remarkable phenomenon still waiting for us in RLC circuits.
+
+183
+00:16:36,120 --> 00:16:42,120
+What happens when the inductive and capacitive reactances exactly cancel at just the right frequency?
+
+184
+00:16:43,640 --> 00:16:47,480
+In this scenario, the circuit enters a state called resonance,
+
+185
+00:16:47,480 --> 00:16:50,120
+one of the most powerful and beautiful effects in physics.
+
+186
+00:16:50,120 --> 00:16:53,400
+That's what we'll explore in the next video.
+
+187
+00:16:54,360 --> 00:17:00,040
+By the way, I will soon be releasing practice problems for this video on the free CyberPhysics iOS app,
+
+188
+00:17:00,040 --> 00:17:04,920
+which already contains practice problems on capacitors and GTC physics.
+
+189
+00:17:04,920 --> 00:17:16,840
+Thanks for watching.
+

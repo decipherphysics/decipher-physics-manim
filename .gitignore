@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Manim outputs (add locally; do not commit)
+videos/
+**/partial_movie_files/
+custom_config.yml
+
+# Media (not stored in this repo)
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+*.aup3
+**/audio/
+**/videos_HD/
+**/videos_UHD/
+**/videos_HD_revamp/
+**/videos_correct/
+**/audio_revamp/

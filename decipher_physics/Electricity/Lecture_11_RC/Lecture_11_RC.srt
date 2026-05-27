@@ -1,0 +1,776 @@
+1
+00:00:00,720 --> 00:00:05,200
+If you've heard of resistor capacitor circuits, or RC circuits for short,
+
+2
+00:00:05,760 --> 00:00:09,920
+you've almost certainly seen this equation. Tau equals R times C.
+
+3
+00:00:10,960 --> 00:00:15,600
+This Greek letter tau is called the time constant, which sounds strange because
+
+4
+00:00:15,600 --> 00:00:19,920
+resistance R and capacitance C are seemingly unrelated to time in any way.
+
+5
+00:00:21,120 --> 00:00:26,960
+But they are. In fact, in any circuit containing one capacitor and any arrangement of resistors,
+
+6
+00:00:26,960 --> 00:00:31,760
+this single number tau decides how fast the capacitor charges and discharges.
+
+7
+00:00:32,720 --> 00:00:36,880
+It dictates exactly how the charge in the plates, the voltage across them,
+
+8
+00:00:36,880 --> 00:00:40,800
+the energy stored in them, and the current through the circuit evolve with time.
+
+9
+00:00:42,160 --> 00:00:46,880
+In this lecture, we'll figure out exactly how to calculate these four quantities
+
+10
+00:00:46,880 --> 00:00:50,480
+at any moment in time during the charging and discharging processes.
+
+11
+00:00:51,360 --> 00:00:56,720
+We'll figure out where the constant tau equals RC comes from, and see what happens when we vary it.
+
+12
+00:00:56,960 --> 00:01:02,400
+So let's start with the charging process of the most basic RC circuit,
+
+13
+00:01:02,400 --> 00:01:05,760
+consisting of a battery, a resistor, and a capacitor in series.
+
+14
+00:01:06,640 --> 00:01:11,360
+Our goal is to find the charge in the plates Q, the voltage across the plates V,
+
+15
+00:01:11,360 --> 00:01:16,560
+the energy of the plates U, and the current through the circuit I, at any moment in time.
+
+16
+00:01:17,360 --> 00:01:20,800
+So we will start by writing these variables as a function of time T.
+
+17
+00:01:20,800 --> 00:01:25,760
+The first thing we can do is list what we already know about our circuits,
+
+18
+00:01:25,760 --> 00:01:30,400
+regarding the three components in it. The first is the constant battery voltage,
+
+19
+00:01:30,400 --> 00:01:35,360
+which we'll label V0. As always, there is a small internal resistance,
+
+20
+00:01:35,360 --> 00:01:41,280
+but to keep things simple we'll ignore it. The resistor meanwhile has a constant resistance R,
+
+21
+00:01:41,280 --> 00:01:47,120
+while the capacitor has a constant capacitance C. We established all this back in videos 5,
+
+22
+00:01:47,120 --> 00:01:55,440
+6, and 9 if you need help. So how do we solve this system? Well of course, as for any DC circuit,
+
+23
+00:01:55,440 --> 00:02:01,680
+we can apply Kirchhoff's laws, which we discussed back in video 8. Let's start by applying Kirchhoff's
+
+24
+00:02:01,680 --> 00:02:07,120
+current law, which in a series circuit is incredibly simple, stating that the current through any point
+
+25
+00:02:07,120 --> 00:02:12,080
+in the circuit is the same, whether it's through the resistor, the capacitor, or the battery.
+
+26
+00:02:13,360 --> 00:02:18,560
+Kirchhoff's voltage law yields something more interesting. In this case, the voltage is provided
+
+27
+00:02:18,560 --> 00:02:23,840
+entirely by the battery, so the fixed battery voltage is equal to the voltage through the resistor,
+
+28
+00:02:23,840 --> 00:02:30,640
+which we'll label VR, plus the capacitor voltage V. Both of these quantities are going to vary with time,
+
+29
+00:02:30,640 --> 00:02:36,880
+while the battery voltage stays fixed. Our goal from here is to find a way to write this equation
+
+30
+00:02:36,880 --> 00:02:42,240
+in terms of the constants we know, and one of the variables we don't yet know. How would we do this?
+
+31
+00:02:42,960 --> 00:02:49,040
+Well we know from our capacitance equation C equals Q over V, that the ratio of Q and V in a capacitor
+
+32
+00:02:49,040 --> 00:02:57,440
+stays fixed. So we can write V across our capacitor as Q over C. Why is this useful? While the voltage
+
+33
+00:02:57,440 --> 00:03:04,240
+drop across our resistor is the current I times the resistance. What is the current? Well, by
+
+34
+00:03:04,240 --> 00:03:09,440
+definition, it is the change in charge over the change in time, and in differential form we can
+
+35
+00:03:09,440 --> 00:03:16,720
+write this as dQ by dt. And what's beautiful about this is that this Q is the same as the Q in the plates,
+
+36
+00:03:16,720 --> 00:03:22,080
+because according to Kirchhoff's current law, if the current is the same through our entire circuit,
+
+37
+00:03:22,080 --> 00:03:26,320
+then the charge going into the plates at any moment must be the same as the charge going through
+
+38
+00:03:26,320 --> 00:03:33,760
+the resistor. So we can rewrite Kirchhoff's voltage law like so, where the constant battery voltage
+
+39
+00:03:33,760 --> 00:03:40,720
+equals the resistance times dQ by dt plus Q over C. This is a first order differential equation,
+
+40
+00:03:40,720 --> 00:03:45,920
+and if we can solve it for the variable Q, we can find the function for Q that satisfies this.
+
+41
+00:03:46,960 --> 00:03:50,640
+If you aren't familiar with how to solve first order differential equations,
+
+42
+00:03:50,640 --> 00:03:55,200
+I suggest looking it up, as I won't spend too long explaining why the following method works here.
+
+43
+00:03:55,840 --> 00:04:01,600
+But anyway, to solve this, our goal is to basically write this part of our equation as the derivative,
+
+44
+00:04:01,600 --> 00:04:08,640
+with respect to time, of one function in brackets. First of all, we divide by r to remove the constant
+
+45
+00:04:08,640 --> 00:04:15,680
+in front of dQ by dt. Then, we use a very clever trick where we multiply the entire expression by
+
+46
+00:04:15,680 --> 00:04:21,200
+something called an integrating factor, which is always equal to the exponents of the integral of the
+
+47
+00:04:21,200 --> 00:04:30,240
+coefficient of our variable, in this case Q. So, it is e to the integral of 1 over r times c, with respect to time t.
+
+48
+00:04:31,760 --> 00:04:37,840
+This is a really easy integral, equal to t over rc plus a constant a, so our integrating factor
+
+49
+00:04:37,840 --> 00:04:44,400
+is e to the power t over rc plus a, which we can rewrite as a constant b e to the t over rc.
+
+50
+00:04:45,760 --> 00:04:50,880
+Multiplying our entire expression by this, we get this, so we can automatically cancel out
+
+51
+00:04:50,880 --> 00:04:57,520
+this unknown constant b. Now our equation is in this form. We can now see that almost by magic,
+
+52
+00:04:57,520 --> 00:05:03,520
+we can factor out the d by dt like so. If you're not convinced that this line equals the previous line,
+
+53
+00:05:04,080 --> 00:05:07,040
+feel free to pause the video and evaluate this derivative yourself.
+
+54
+00:05:08,400 --> 00:05:14,240
+Anyway, this is now an easy equation to solve, and we can do it by simply integrating both sides,
+
+55
+00:05:14,240 --> 00:05:19,360
+which is easy to do. On the right hand side, this removes the derivative term,
+
+56
+00:05:19,360 --> 00:05:23,200
+and on the left hand side, we just need to integrate this with respect to time.
+
+57
+00:05:24,160 --> 00:05:30,160
+Integrating exponentials is easy, it's just 1 over 1 over rc times e to the t over rc.
+
+58
+00:05:30,960 --> 00:05:35,200
+So our left hand side expression becomes the constant v0 over r times rc,
+
+59
+00:05:35,760 --> 00:05:39,200
+times e to the t over rc plus a constant b in brackets.
+
+60
+00:05:40,160 --> 00:05:44,960
+Expanding this, we'll rewrite b times the constants as another unknown constant d.
+
+61
+00:05:46,000 --> 00:05:51,520
+All in all we get this expression, and to make it look neater, we'll move our e to the t over rc terms
+
+62
+00:05:51,520 --> 00:05:58,640
+to the same side, and factorise, leaving the constant d equals q take v0 c times e to the t over rc.
+
+63
+00:05:58,640 --> 00:06:05,040
+This might look strange, but we now have an equation relating the charge in the plates q to the time t.
+
+64
+00:06:05,600 --> 00:06:10,960
+We can get rid of this unknown constant d very easily by considering the initial conditions of our circuit.
+
+65
+00:06:11,760 --> 00:06:15,520
+At the time t equals zero, we know the charge in the plates must be zero.
+
+66
+00:06:16,320 --> 00:06:23,440
+If we substitute these conditions into our equation, we get d equals zero take v0 times c times e to the
+
+67
+00:06:23,440 --> 00:06:31,120
+zero. So d equals minus v0 times c. Therefore, we can rewrite our expression for q as follows.
+
+68
+00:06:32,160 --> 00:06:35,760
+We can rearrange this to more conveniently write q in terms of time t.
+
+69
+00:06:36,800 --> 00:06:43,120
+If we divide through by e to the t over rc, we get minus v0 c times e to the minus t over rc
+
+70
+00:06:43,120 --> 00:06:59,520
+in brackets. This is our final expression for q in terms of time. This answer might seem quite
+
+71
+00:06:59,520 --> 00:07:04,400
+complex and random, but we'll see in a minute that this expression is really quite amazing,
+
+72
+00:07:04,400 --> 00:07:11,440
+and it's beautiful how it appears after all that working. So let's now look closely at it. First of all,
+
+73
+00:07:11,440 --> 00:07:16,560
+we see that we have the battery voltage times the capacitance, which you'll notice is oddly familiar
+
+74
+00:07:16,560 --> 00:07:22,400
+to our capacitance equation. In fact, this product is the charge in our plates when v is equal to the
+
+75
+00:07:22,400 --> 00:07:28,800
+battery voltage, which is when our capacitor is fully charged. We can therefore write this as q0,
+
+76
+00:07:28,800 --> 00:07:32,640
+which denotes the charge on the plates when the voltage across the plate is equal to the battery
+
+77
+00:07:32,640 --> 00:07:38,960
+voltage, i.e. fully charged. Then we have this 1 minus e to the minus t over rc in brackets.
+
+78
+00:07:39,840 --> 00:07:46,000
+This factor has no units, and it describes the charge at any moment in time. If we plot the graph
+
+79
+00:07:46,000 --> 00:07:53,120
+of q versus t, you'll see something like this, where initially q rises very quickly before exponentially
+
+80
+00:07:53,120 --> 00:08:00,320
+tailing off to the maximum value q0. This exponential decay makes complete sense as charges repel.
+
+81
+00:08:01,040 --> 00:08:04,720
+If there is more charge in the plates, it is harder to push even more charge in.
+
+82
+00:08:05,600 --> 00:08:10,240
+Ignoring the constants for a moment, if we look at the extremes at t equals 0,
+
+83
+00:08:10,240 --> 00:08:18,080
+the exponential is equal to 1, so the brackets are equal to 0. So the charge is 0. If we then charge our
+
+84
+00:08:18,080 --> 00:08:25,600
+our plates, as t tends to infinity, the exponential tends to 0. So the brackets tend to 1. Therefore,
+
+85
+00:08:25,600 --> 00:08:32,720
+our charge tends to q0. But why is the resistance and the capacitance in this exponential? Why would
+
+86
+00:08:32,720 --> 00:08:38,720
+they be linked to the time variable? To answer this, let's first look at the units of resistance and
+
+87
+00:08:38,720 --> 00:08:45,520
+capacitance. Resistance by definition is volts per amp, while capacitance by definition is coulombs per volt.
+
+88
+00:08:46,480 --> 00:08:52,880
+So r times c means we can cancel the volts to leave coulombs per amp. By definition,
+
+89
+00:08:52,880 --> 00:09:00,000
+amps are coulombs per second. So we get coulombs per coulombs per second, but we can cancel the coulombs
+
+90
+00:09:00,000 --> 00:09:08,560
+to leave seconds. So yes, resistance times capacitance means time. This probably seems absolutely insane to
+
+91
+00:09:08,560 --> 00:09:14,880
+you, as how on earth can the property of a resistor times the property of a capacitor be time? But it's true,
+
+92
+00:09:14,880 --> 00:09:20,000
+and quite beautiful, as these units obviously match the units of our time variable. So,
+
+93
+00:09:20,560 --> 00:09:26,640
+our exponent is unitless, as it should be. It's very neat how going through that entire differential
+
+94
+00:09:26,640 --> 00:09:33,120
+equation yields this result naturally. A nice way of thinking about it is by saying the capacitance c
+
+95
+00:09:33,120 --> 00:09:38,240
+determines how much charge we want in our plates for a given battery voltage, while r determines how
+
+96
+00:09:38,240 --> 00:09:43,680
+fast we can move the charge into the plates. This equation really works like clockwork.
+
+97
+00:09:44,720 --> 00:09:50,240
+For neatness, we like to write this constant rc as another constant tau, which we call the time
+
+98
+00:09:50,240 --> 00:09:58,400
+constant. Let's visualize this constant on a graph. When t is equal to tau, our exponent is equal to e to the
+
+99
+00:09:58,400 --> 00:10:04,560
+minus 1, which is obviously a fixed number, no matter what else happens in our system. Our brackets
+
+100
+00:10:04,560 --> 00:10:12,240
+therefore become 1 take e to the minus 1, which always has the value 0.63. So when the time is tau,
+
+101
+00:10:12,240 --> 00:10:19,040
+the charge in our plates must be 0.63 of q0, no matter what. At t is equal to 2 tau,
+
+102
+00:10:19,680 --> 00:10:27,920
+we get 1 take e to the minus 2, equal to 0.87. So for every chunk of time tau, an increasingly
+
+103
+00:10:27,920 --> 00:10:33,680
+small chunk of charge has been moved into the plates. All in all, as long as we know the battery
+
+104
+00:10:33,680 --> 00:10:39,360
+voltage, capacitance and resistance, using this equation we can find the charge in the plates at
+
+105
+00:10:39,360 --> 00:10:46,800
+any time t. Let's now figure out the voltage, current and energy, which will be much easier to do.
+
+106
+00:10:47,600 --> 00:10:53,040
+The voltage, as we know, is just the charge in the plates over the capacitance. So if we divide our
+
+107
+00:10:53,040 --> 00:10:58,800
+charge expression by c, we automatically get the voltage, which is really neat, equal to the battery
+
+108
+00:10:58,800 --> 00:11:06,000
+voltage v0 times 1 take e to the minus t over rc. This makes complete sense, as it shows that our plate
+
+109
+00:11:06,000 --> 00:11:11,200
+voltage is approaching the battery voltage at the same rate that our charge is approaching q0.
+
+110
+00:11:11,200 --> 00:11:17,600
+As for the current, we know it's just the derivative of the charge with respect to time.
+
+111
+00:11:18,480 --> 00:11:23,440
+If we apply this to our charge expression and expand the brackets, we find the constant term
+
+112
+00:11:23,440 --> 00:11:30,000
+just disappears, leaving us with the derivative of e to the minus t over rc, which is really easy,
+
+113
+00:11:30,000 --> 00:11:35,840
+where we just take the constants out front like so. If we cancel these constants, we find the current
+
+114
+00:11:35,840 --> 00:11:43,760
+to be v0 over r times e to the minus t over rc. v0 over r is the initial current in our circuit,
+
+115
+00:11:43,760 --> 00:11:49,520
+which we'll rewrite as i0. So this expression is a little different to the others, but it makes
+
+116
+00:11:49,520 --> 00:11:54,720
+complete sense, as the current starts at a very high value, then exponentially decreases as more
+
+117
+00:11:54,720 --> 00:12:00,560
+charge is in the plate. But what's interesting is that we have this same exponential here, which
+
+118
+00:12:00,560 --> 00:12:05,600
+means that the current changes at the same rate as the charge and voltage. This is because they're
+
+119
+00:12:05,600 --> 00:12:10,800
+all controlled by the same physical process, charge flowing through a resistor into a capacitor.
+
+120
+00:12:12,320 --> 00:12:17,120
+Now there's one more quantity which is useful to us here, which is the plate energy. From the
+
+121
+00:12:17,120 --> 00:12:23,120
+previous lecture, we found that this is just a half times q times v. So if we substitute our values in,
+
+122
+00:12:23,120 --> 00:12:32,080
+we get a half q0v0 times 1 take e to the minus t over rc all squared. We can say that a half q0v0 is
+
+123
+00:12:32,080 --> 00:12:39,120
+the maximum energy u0, while the brackets determine how the energy varies with time. So the energy
+
+124
+00:12:39,120 --> 00:12:44,080
+actually varies in a different way with time. Plotting this, we get the following trend for the
+
+125
+00:12:44,080 --> 00:12:51,600
+energy as a function of time. So let's summarise our results for the charging process. We can see that
+
+126
+00:12:51,600 --> 00:12:56,320
+all these graphs are governed by the same time constant tau, equal to the resistance times the
+
+127
+00:12:56,320 --> 00:13:04,080
+capacitance. We can easily find the values for t equals tau, and so on. But what happens when we
+
+128
+00:13:04,080 --> 00:13:12,640
+vary r and c? Well if we vary r, the graphs vary like so. And if we vary c, this happens.
+
+129
+00:13:14,960 --> 00:13:20,880
+Let's break down each graph individually, as there is quite a bit going on here. First of all,
+
+130
+00:13:20,880 --> 00:13:27,360
+when increasing r, no matter what, tau increases. And as we know, this is the deciding factor for
+
+131
+00:13:27,360 --> 00:13:33,760
+how long the process takes. So the process takes longer now. But there are also the constants q0,
+
+132
+00:13:33,760 --> 00:13:42,640
+v0, i0 and u0. When varying r, q0, v0 and u0 stay unchanged, but i0 does in fact vary,
+
+133
+00:13:42,640 --> 00:13:50,480
+as it is equal to v0 over r. If we increase the capacitance, once again tau increases.
+
+134
+00:13:51,280 --> 00:14:00,160
+This time however, q0 and u0 also increase, as q0 equals c times v0, and u0 is a half c times v0 squared.
+
+135
+00:14:01,280 --> 00:14:07,840
+Meanwhile, v0 and i0 remain unchanged. Now to be clear, the main thing we care about here is the
+
+136
+00:14:07,840 --> 00:14:14,320
+time it takes for us to charge our capacitor, which entirely depends on tau. So increasing r or c
+
+137
+00:14:14,320 --> 00:14:22,480
+increases the charging time, and vice versa. So what about discharging? Here the setup is almost
+
+138
+00:14:22,480 --> 00:14:28,480
+identical, but now we start with a fully charged capacitor and no battery. In this scenario, the
+
+139
+00:14:28,480 --> 00:14:34,880
+capacitor acts as the voltage source, driving current through the resistor. Using the same loop as before,
+
+140
+00:14:34,880 --> 00:14:40,560
+Kirchhoff's voltage law now says the capacitor voltage v plus the resistor voltage vr equals zero.
+
+141
+00:14:41,440 --> 00:14:50,400
+So rearranged, v equals minus vr. Like we did before, we can write this as q over c equals minus i times r,
+
+142
+00:14:50,400 --> 00:14:59,760
+and since i is dq by dt, we get q over c equals minus r times dq by dt. This rearranges to dq by dt equals
+
+143
+00:14:59,760 --> 00:15:05,280
+minus q over r times dq by dt. This equation is miles easier to solve than the one we had for the
+
+144
+00:15:05,280 --> 00:15:12,160
+charging process, and we can do so by separating the variables such that 1 over q dq equals minus 1
+
+145
+00:15:12,160 --> 00:15:18,640
+over r c dt. You can probably already see where this is going. Integrating both sides gives us the
+
+146
+00:15:18,640 --> 00:15:25,280
+natural log of q equals minus t over r c plus a constant a. Taking the exponent of both sides,
+
+147
+00:15:25,840 --> 00:15:32,000
+we get q equals e to the minus t over r c plus a constant a, which we'll rewrite as a constant b
+
+148
+00:15:32,000 --> 00:15:39,200
+times the exponential. In this discharging scenario, we'll say that t equals zero, q equals q naught,
+
+149
+00:15:39,200 --> 00:15:45,680
+and if we plug these into our equation, we see that q naught equals b. So our final expression is q
+
+150
+00:15:45,680 --> 00:15:52,800
+equals q naught e to the minus t over r c. And that's literally all there is to it. The charge decays
+
+151
+00:15:52,800 --> 00:15:58,480
+exponentially from q naught to zero, with the exact same time constant r c controlling the rate.
+
+152
+00:15:59,840 --> 00:16:05,440
+We can find the voltage just as we did before. As v equals q over c, dividing through by c
+
+153
+00:16:05,440 --> 00:16:12,880
+immediately gets us the expression v equals v naught times e to the minus t over r c. For the current,
+
+154
+00:16:12,880 --> 00:16:20,000
+i equals dq by dt, which gives us i equals minus q naught over r c times e to the minus t over r c.
+
+155
+00:16:20,000 --> 00:16:25,200
+The minus sign shows that the current flows in the opposite direction during discharge.
+
+156
+00:16:26,240 --> 00:16:30,400
+These constants, as you might have guessed, can be simplified to minus i naught,
+
+157
+00:16:30,400 --> 00:16:33,280
+which is the same initial current from the charging process.
+
+158
+00:16:34,880 --> 00:16:39,600
+So in fact, our discharging current expression is identical to the charging expression,
+
+159
+00:16:39,600 --> 00:16:41,120
+except the direction is reversed.
+
+160
+00:16:41,120 --> 00:16:47,680
+This makes complete sense, as in both cases, the current will be largest initially, then it will
+
+161
+00:16:47,680 --> 00:16:53,360
+tail off. In my plot, we've ignored the sign and plotted the magnitude to keep things simple.
+
+162
+00:16:54,560 --> 00:17:02,160
+Lastly, the energy is just a half q times v again, which now yields u naught times e to the minus t over r c
+
+163
+00:17:02,160 --> 00:17:04,880
+squared. It can be plotted like so.
+
+164
+00:17:08,560 --> 00:17:13,440
+If we line up these graphs side by side again, we can see that they are all governed by the same
+
+165
+00:17:13,440 --> 00:17:19,760
+tau as in the charging process. As we vary the resistance, we find the graphs vary in the exact
+
+166
+00:17:19,760 --> 00:17:23,920
+same way as in the charging process, following the exact same rules as before.
+
+167
+00:17:26,080 --> 00:17:28,400
+This goes for varying the capacitance also.
+
+168
+00:17:35,040 --> 00:17:40,480
+So all in all, we get these eight expressions for the charge, voltage, current and energy,
+
+169
+00:17:40,480 --> 00:17:43,840
+as a function of time, for the charging and discharging processes.
+
+170
+00:17:44,720 --> 00:17:49,040
+As you can see, the length of the processes entirely depends on the same time constant
+
+171
+00:17:49,040 --> 00:17:54,640
+tau equals r c. Therefore, as long as you know the resistance and capacitance,
+
+172
+00:17:54,640 --> 00:17:58,000
+you can figure out exactly how long the charging process will take.
+
+173
+00:17:59,120 --> 00:18:02,160
+Every expression here depends on this exponential decay term.
+
+174
+00:18:03,680 --> 00:18:08,960
+So overall, considering the previous two lectures, where we discussed the capacitance and the energy
+
+175
+00:18:08,960 --> 00:18:13,360
+stored in a capacitor, we now have a solid understanding of how capacitors work.
+
+176
+00:18:13,840 --> 00:18:17,680
+At least in DC circuits, which have been the focus of the series up to this point.
+
+177
+00:18:18,800 --> 00:18:24,480
+Everything we've done so far in this series assumes the voltage source is fixed, using a battery of some
+
+178
+00:18:24,480 --> 00:18:29,600
+sort. But in the real world, many electrical systems don't actually work like this.
+
+179
+00:18:30,560 --> 00:18:36,240
+Instead, they use an alternating current, or AC, where the current direction continuously flips.
+
+180
+00:18:37,280 --> 00:18:42,400
+In the next few parts of this series, I want to discuss with you what AC electricity is,
+
+181
+00:18:42,400 --> 00:18:44,240
+how it works, and why we use it.
+
+182
+00:18:45,040 --> 00:18:48,480
+By the way, if you enjoyed this video, and like testing your physics knowledge,
+
+183
+00:18:48,480 --> 00:18:52,240
+you're welcome to check out the Decipher Physics app, which is completely free,
+
+184
+00:18:52,240 --> 00:18:54,640
+and has over 100 questions for you to work through.
+
+185
+00:18:54,640 --> 00:18:55,760
+Looks like it looks amazing.
+
+186
+00:18:55,760 --> 00:18:56,800
+That's more tempo Basil Ansäg.
+
+187
+00:18:57,200 --> 00:18:58,340
+That looks great.
+
+188
+00:18:58,340 --> 00:19:02,340
+Now a deck comes on.
+
+189
+00:19:02,340 --> 00:19:07,220
+Let's see.
+
+190
+00:19:07,220 --> 00:19:12,000
+And so finally, let's see.
+
+191
+00:19:12,500 --> 00:19:15,060
+Now a deck of the ladder coming up, and I can keep this direction,
+
+192
+00:19:15,200 --> 00:19:17,600
+the team moving into the gavel space to go.
+
+193
+00:19:17,600 --> 00:19:19,600
+And I can keep this direction.
+
+194
+00:19:19,600 --> 00:19:23,620
+We однойひ č, thousand and twenty-fy этом.
+

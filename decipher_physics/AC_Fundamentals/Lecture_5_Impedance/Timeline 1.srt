@@ -1,0 +1,744 @@
+1
+00:00:00,560 --> 00:00:04,320
+If you've ever studied AC circuits, you've probably encountered this equation,
+
+2
+00:00:04,960 --> 00:00:11,280
+z equals r plus jx, or this one, z equals the square root of r squared plus x squared.
+
+3
+00:00:12,160 --> 00:00:17,600
+And maybe you memorized them and applied them, but deep down they probably still felt abstract.
+
+4
+00:00:18,640 --> 00:00:23,040
+Because what is impedance, really? Why can't we just use resistance,
+
+5
+00:00:23,040 --> 00:00:25,360
+and why does it suddenly have to be a complex number?
+
+6
+00:00:25,360 --> 00:00:30,880
+In this video, we're going to strip AC circuits back to their physical foundations,
+
+7
+00:00:30,880 --> 00:00:35,280
+which are energy flow, electromagnetic fields, and charge motion,
+
+8
+00:00:35,280 --> 00:00:37,760
+then build up the idea of impedance from scratch.
+
+9
+00:00:39,120 --> 00:00:42,560
+First, we'll revisit exactly what electrical resistance is,
+
+10
+00:00:42,560 --> 00:00:46,080
+and see that it's not just Ohm's law, as is sometimes suggested.
+
+11
+00:00:46,880 --> 00:00:50,800
+Then, we'll explore how capacitors and inductors also affect the current,
+
+12
+00:00:50,800 --> 00:00:53,280
+but in a completely different way to the resistance.
+
+13
+00:00:53,280 --> 00:00:59,600
+In doing so, we'll uncover the true physical origin of phase shifts between voltages and currents.
+
+14
+00:01:00,800 --> 00:01:04,960
+Finally, we'll unify everything into a single geometric picture,
+
+15
+00:01:04,960 --> 00:01:08,400
+revealing why impedance is naturally a complex quantity,
+
+16
+00:01:08,400 --> 00:01:12,400
+and why AC circuit theory involves the geometry of vectors and triangles.
+
+17
+00:01:13,200 --> 00:01:17,360
+So let's start with the basics, by reminding ourselves what resistance really is.
+
+18
+00:01:18,400 --> 00:01:22,160
+In a DC circuit, a fixed voltage causes electrons to drift,
+
+19
+00:01:22,880 --> 00:01:27,200
+but they can only drift at a steady velocity, because they are constantly colliding with ions.
+
+20
+00:01:28,160 --> 00:01:33,120
+During these collisions, electrons lose some energy, which is dissipated from the circuit as heat.
+
+21
+00:01:34,240 --> 00:01:36,400
+This effect is what we call resistance.
+
+22
+00:01:37,120 --> 00:01:38,720
+And this is important to clarify.
+
+23
+00:01:39,360 --> 00:01:43,040
+Resistance is not necessarily the ratio between voltage and current.
+
+24
+00:01:43,760 --> 00:01:48,400
+For a simple situation like this, it is, but only because nothing else is going on.
+
+25
+00:01:49,280 --> 00:01:52,400
+And crucially, resistance doesn't care about direction.
+
+26
+00:01:53,040 --> 00:01:57,120
+If we swap our battery for an AC voltage source, physics doesn't change.
+
+27
+00:01:57,120 --> 00:01:59,840
+The electrons are still colliding with ions.
+
+28
+00:02:00,880 --> 00:02:04,880
+All the energy is dissipated as heat, because that's the only place it can go.
+
+29
+00:02:05,840 --> 00:02:09,520
+But this is not the only way that a circuit can limit the flow of electrons.
+
+30
+00:02:10,240 --> 00:02:13,040
+We can also limit it with capacitors and inductors.
+
+31
+00:02:14,160 --> 00:02:18,160
+A capacitor, fundamentally, stores energy in the form of an electric field.
+
+32
+00:02:19,040 --> 00:02:24,080
+It does this by separating charge onto its plates, which creates an electric field between them.
+
+33
+00:02:24,080 --> 00:02:28,000
+In a DC circuit, the behaviour is straightforward.
+
+34
+00:02:28,720 --> 00:02:32,320
+We apply a fixed voltage, charge gradually flows onto the plates,
+
+35
+00:02:32,880 --> 00:02:37,200
+the electric field builds up, and eventually everything settles into equilibrium.
+
+36
+00:02:38,480 --> 00:02:42,960
+But what happens when we apply an AC source, where the voltage is constantly changing?
+
+37
+00:02:44,080 --> 00:02:47,520
+In this case, the capacitor is continuously charging and discharging.
+
+38
+00:02:48,160 --> 00:02:51,760
+The electric field between the plates is constantly building up and collapsing.
+
+39
+00:02:52,560 --> 00:02:56,000
+But crucially, this process cannot happen instantly.
+
+40
+00:02:57,520 --> 00:03:01,920
+The one key rule of capacitors is that the ratio between the charge on the plates
+
+41
+00:03:01,920 --> 00:03:05,520
+and the voltage across them is constant, equal to the capacitance.
+
+42
+00:03:06,640 --> 00:03:09,440
+In our circuit, because we only have the capacitor,
+
+43
+00:03:09,440 --> 00:03:12,720
+the voltage of the plates must match the AC voltage source.
+
+44
+00:03:13,760 --> 00:03:17,840
+So when V changes, the charge on the plates must also change simultaneously.
+
+45
+00:03:17,840 --> 00:03:24,000
+Now, what we want to know is how the current relates to this voltage.
+
+46
+00:03:24,720 --> 00:03:30,560
+The current in its simplest form is the flow of charge, i.e. the rate that charge is moving through the circuit.
+
+47
+00:03:31,760 --> 00:03:34,720
+Let's plot the voltage with time and see if we can figure it out.
+
+48
+00:03:34,720 --> 00:03:41,840
+The voltage is of course a simple sinusoid, so the charge must also be a sinusoid,
+
+49
+00:03:41,840 --> 00:03:45,200
+just with a different amplitude which is scaled by the capacitance.
+
+50
+00:03:46,240 --> 00:03:47,840
+This graph is not scaled by the way.
+
+51
+00:03:48,880 --> 00:03:50,880
+Let's look at each step in our waveforms.
+
+52
+00:03:52,160 --> 00:03:57,200
+At the beginning, there is no charge on our plates, but it is about to increase very quickly.
+
+53
+00:03:58,000 --> 00:04:01,040
+For this to happen, there must already be a current flowing.
+
+54
+00:04:02,000 --> 00:04:07,280
+In fact, given this is the sharpest rate of increase in charge, the current must be at its maximum.
+
+55
+00:04:09,440 --> 00:04:14,400
+After a quarter of a cycle, the voltage peaks and no more charge is moving onto the plates.
+
+56
+00:04:15,360 --> 00:04:17,440
+Therefore, the current has dropped to zero.
+
+57
+00:04:18,240 --> 00:04:23,600
+For the rest of the cycle, we can observe the same trends, just with the current pointing in the other direction.
+
+58
+00:04:23,600 --> 00:04:32,160
+Of course, the curve we are sketching is another sinusoid, that is exactly 90 degrees ahead of our voltage curve.
+
+59
+00:04:33,040 --> 00:04:35,600
+This is the current in an AC capacitor circuit.
+
+60
+00:04:37,200 --> 00:04:38,880
+We can easily derive this result too.
+
+61
+00:04:39,600 --> 00:04:48,000
+As i is defined as dq by dt, and q equals c times v, for the capacitor, we can write i as c divided by dt.
+
+62
+00:04:49,280 --> 00:04:52,240
+This is the general equation for capacitors in AC circuits.
+
+63
+00:04:52,880 --> 00:04:59,440
+If we substitute our voltage equation in, and take the derivative, we get the current of cosine omega t,
+
+64
+00:04:59,440 --> 00:05:03,280
+which is of course equal to sine omega t plus 90 degrees.
+
+65
+00:05:05,280 --> 00:05:06,880
+But what does this mean exactly?
+
+66
+00:05:07,840 --> 00:05:12,720
+Fundamentally, this phase shift is the direct consequence of storing energy in electric fields.
+
+67
+00:05:13,760 --> 00:05:18,960
+Changing electric fields requires energy transfer, which can only happen through the transfer of charge,
+
+68
+00:05:18,960 --> 00:05:20,160
+which takes time.
+
+69
+00:05:21,280 --> 00:05:26,800
+This creates a built-in delay between the rate of charge flow and charge actually in the plates,
+
+70
+00:05:26,800 --> 00:05:28,240
+which is what creates the field.
+
+71
+00:05:29,200 --> 00:05:32,400
+This effect is also called electromagnetic inertia,
+
+72
+00:05:32,400 --> 00:05:36,160
+which is the reluctance of electric and magnetic fields to change instantly.
+
+73
+00:05:36,160 --> 00:05:39,840
+On that note, let's now turn to the inductor.
+
+74
+00:05:40,720 --> 00:05:44,640
+An inductor fundamentally stores energy in the form of a magnetic field.
+
+75
+00:05:45,600 --> 00:05:49,360
+This field is generated by electric currents flowing through the inductor coil.
+
+76
+00:05:49,360 --> 00:05:57,120
+In our DC circuit, electrons move through the coil like so, which generates a magnetic field going straight through the inductor.
+
+77
+00:05:58,240 --> 00:06:00,800
+The presence of this field has important consequences.
+
+78
+00:06:01,760 --> 00:06:05,280
+When we first attach a battery, the current does not appear instantly.
+
+79
+00:06:05,920 --> 00:06:08,560
+Instead, it gradually rises to a steady value.
+
+80
+00:06:09,760 --> 00:06:13,360
+This delay occurs because building the magnetic field requires energy.
+
+81
+00:06:14,240 --> 00:06:20,640
+As the current begins to increase, the growing magnetic field generates a back voltage that resists the change in current.
+
+82
+00:06:21,600 --> 00:06:23,920
+As a result, the current cannot change instantly.
+
+83
+00:06:25,360 --> 00:06:27,840
+This equally applies when we use an AC voltage.
+
+84
+00:06:27,840 --> 00:06:35,040
+With the voltage constantly changing, the magnetic field is not only growing and collapsing, but also continuously changing direction.
+
+85
+00:06:36,800 --> 00:06:41,840
+The voltage source cannot change the current instantly, because it must grow or collapse the magnetic field.
+
+86
+00:06:42,640 --> 00:06:44,960
+So, the current lags behind the voltage.
+
+87
+00:06:46,240 --> 00:06:51,200
+When the voltage is at its largest, the change in current is at its maximum.
+
+88
+00:06:52,240 --> 00:06:57,040
+Meanwhile, as the voltage drops down to zero, the change in current drops to zero.
+
+89
+00:06:58,160 --> 00:07:00,560
+So, this is where the current hits its maximum.
+
+90
+00:07:03,040 --> 00:07:06,400
+The current therefore lags the voltage by exactly 90 degrees.
+
+91
+00:07:08,160 --> 00:07:14,160
+Generally, the voltage across any inductor is related to the current by V equals L di by dt.
+
+92
+00:07:14,880 --> 00:07:19,520
+And using our sinusoidal voltage, we can easily derive this 90 degree phase shift.
+
+93
+00:07:19,520 --> 00:07:24,240
+Inductors, therefore, are a perfect analog to capacitors.
+
+94
+00:07:25,840 --> 00:07:31,280
+The phase shift in inductors is a consequence of the fact that inductors store energy in magnetic fields.
+
+95
+00:07:32,240 --> 00:07:38,160
+This is once again electromagnetic inertia, the reluctance of electric and magnetic fields to change instantly.
+
+96
+00:07:38,160 --> 00:07:42,080
+Let's summarise what we have learnt so far.
+
+97
+00:07:43,040 --> 00:07:49,520
+We have shown that for both capacitors and inductors, there is a secondary factor, electromagnetic inertia, which impedes current.
+
+98
+00:07:50,480 --> 00:07:53,440
+Mathematically, it does this by creating phase shifts.
+
+99
+00:07:53,440 --> 00:07:57,360
+This effect is not the same as resistance.
+
+100
+00:07:58,320 --> 00:08:05,120
+Resistance causes energy to dissipate out of the circuit as heat, while these effects temporarily store and release energy.
+
+101
+00:08:05,120 --> 00:08:09,840
+No energy is lost, but there are delays between voltages and currents.
+
+102
+00:08:11,200 --> 00:08:13,120
+We call this effect reactants.
+
+103
+00:08:15,120 --> 00:08:22,560
+We define reactants as the part of the circuit's opposition to alternating currents that comes from energy storage rather than dissipation.
+
+104
+00:08:22,560 --> 00:08:25,840
+So let's now return to our original problem.
+
+105
+00:08:26,640 --> 00:08:32,240
+For AC circuits, the ratio between voltage and current depends on both the resistance and the reactants.
+
+106
+00:08:33,440 --> 00:08:36,560
+We need a third quantity that describes this ratio.
+
+107
+00:08:37,600 --> 00:08:43,520
+The total circuit impedance, denoted by the letter Z, is the ratio between the voltage input and the current.
+
+108
+00:08:44,240 --> 00:08:46,960
+That considers both the resistance and the reactants.
+
+109
+00:08:47,920 --> 00:08:50,720
+This is the total opposition of the circuit to a current.
+
+110
+00:08:50,720 --> 00:08:58,960
+So, we redefine Ohm's law for AC circuits as V equals I times Z, where Z is the impedance.
+
+111
+00:09:00,320 --> 00:09:04,880
+Our next job is to see how the impedance relates to the resistance and the reactants exactly.
+
+112
+00:09:07,440 --> 00:09:14,960
+Let's plot our sinusoidal voltage and an arbitrary unknown current, IT, with amplitude I0 and phase angle phi.
+
+113
+00:09:14,960 --> 00:09:26,000
+As we discussed in the previous video, we can write all sinusoidal quantities, including all voltages and currents, as phasors, simple static vectors on a complex plane.
+
+114
+00:09:27,120 --> 00:09:32,880
+Each phasor has two pieces of information, an amplitude and a phase angle.
+
+115
+00:09:32,880 --> 00:09:40,800
+In any steady state AC circuits, every voltage and current in the circuit oscillates at the same frequency omega.
+
+116
+00:09:41,920 --> 00:09:45,520
+So, we can fully represent them with their amplitude and phase shift.
+
+117
+00:09:47,120 --> 00:09:50,080
+Impedance is the ratio between our voltage and the current.
+
+118
+00:09:50,080 --> 00:09:59,920
+It is the quantity that maps the current phasor onto the voltage phasor, telling us how much we have to stretch and rotate the current arrow to get the voltage arrow.
+
+119
+00:10:01,440 --> 00:10:06,720
+So, the impedance is a polar quantity, with a magnitude Z and rotation angle phi.
+
+120
+00:10:06,720 --> 00:10:17,360
+The magnitude of the impedance tells us how much we have to lengthen the current arrow to match the voltage, while the impedance angle tells us how much we have to rotate it.
+
+121
+00:10:18,560 --> 00:10:24,800
+As we showed in the last part, we can equivalently write this as a complex number, with a real and an imaginary part.
+
+122
+00:10:25,600 --> 00:10:30,160
+We can always switch between polar and complex number form using these equations, by the way.
+
+123
+00:10:30,160 --> 00:10:35,680
+We'll stick with the complex number format, as it is particularly useful for the next part.
+
+124
+00:10:37,360 --> 00:10:41,840
+So now let's look at each component again, and figure out what its impedance must be.
+
+125
+00:10:43,120 --> 00:10:50,880
+For a resistor, voltage and current are in phase, so the ratio between V and I is just R, with no phase shift.
+
+126
+00:10:51,920 --> 00:10:54,960
+So, the impedance is just the resistance, a real number.
+
+127
+00:10:54,960 --> 00:11:06,160
+For a pure capacitor, we saw that the current leaves the voltage by 90 degrees, so, to get from the current phasor to the voltage phasor, we must rotate it to minus 90 degrees.
+
+128
+00:11:07,200 --> 00:11:15,360
+In phasor language, this is equivalent to multiplying the current by minus J, where J is the complex number, the square root of minus 1.
+
+129
+00:11:16,400 --> 00:11:18,480
+The magnitude is scaled by two factors.
+
+130
+00:11:18,480 --> 00:11:25,040
+Firstly, if we increase the capacitance, the capacitor can store more charge for the same voltage.
+
+131
+00:11:25,840 --> 00:11:29,600
+So, we get larger current variations for that voltage.
+
+132
+00:11:30,960 --> 00:11:34,560
+So the impedance decreases, with capacitance increasing.
+
+133
+00:11:35,840 --> 00:11:42,720
+Also, a higher frequency means the voltage oscillates faster, such that there's less time for charge to build up on the plates.
+
+134
+00:11:43,840 --> 00:11:46,400
+This also lowers the circuit impedance to current.
+
+135
+00:11:46,400 --> 00:11:52,000
+The impedance of a capacitor is minus J over omega C.
+
+136
+00:11:53,360 --> 00:11:57,040
+We'll see how to easily derive this result in a moment, if you're not convinced.
+
+137
+00:11:59,360 --> 00:12:02,000
+For a pure inductor, the situation is reversed.
+
+138
+00:12:02,800 --> 00:12:05,440
+Here, the voltage leads the current by 90 degrees.
+
+139
+00:12:06,240 --> 00:12:10,960
+So, we must rotate the current by this amount, which we can do by multiplying by J.
+
+140
+00:12:12,320 --> 00:12:15,120
+The impedance magnitude depends on two factors here, also.
+
+141
+00:12:16,400 --> 00:12:24,240
+Firstly, a larger inductance means a stronger magnetic field for the same current, which means a stronger opposition of the inductor to current flowing.
+
+142
+00:12:25,360 --> 00:12:27,760
+So, impedance scales with inductance.
+
+143
+00:12:28,960 --> 00:12:35,120
+Also, a higher frequency means faster current changes, such that the inductor has to work harder to oppose them.
+
+144
+00:12:35,120 --> 00:12:39,280
+So, impedance grows larger with inductance and frequency.
+
+145
+00:12:40,240 --> 00:12:42,800
+This gives us an impedance of J omega L.
+
+146
+00:12:42,800 --> 00:12:46,080
+You can easily derive these results like so.
+
+147
+00:12:47,040 --> 00:12:52,160
+In phasor format, we can write the voltage source as V naught E to the J omega T.
+
+148
+00:12:52,160 --> 00:12:57,520
+For a resistor, the relationship between current and voltage is just R.
+
+149
+00:12:58,720 --> 00:13:06,720
+For a capacitor, it's C dV by dt, and for an inductor, it's V equals L di by dt, which is, equivalently,
+
+150
+00:13:07,360 --> 00:13:10,640
+1 over L times the integral of V with respect to time.
+
+151
+00:13:10,640 --> 00:13:18,320
+Substituting in our phasor, we can find the equation for current, and then, to get the impedance,
+
+152
+00:13:18,320 --> 00:13:20,960
+simply divide the original voltage by this current.
+
+153
+00:13:24,480 --> 00:13:26,640
+So these are the impedances for each circuit.
+
+154
+00:13:27,520 --> 00:13:31,520
+You'll notice that the results for the capacitor and inductor are multiplied by J.
+
+155
+00:13:31,520 --> 00:13:39,040
+These two results are the reactances of those two components, which we'll label Xc and XL.
+
+156
+00:13:41,280 --> 00:13:44,480
+So basically, each component has its own Ohm's law.
+
+157
+00:13:45,360 --> 00:13:50,560
+The real part of impedance is always resistance, while the imaginary part is reactance.
+
+158
+00:13:52,240 --> 00:13:59,120
+Generally, we can write the impedance as R plus Jx, where R is the total resistance and X is the total reactance.
+
+159
+00:13:59,120 --> 00:14:06,240
+For example, for a series RLC circuit, the resistance is that of the resistor,
+
+160
+00:14:06,240 --> 00:14:09,920
+and the reactance is that of the inductor minus that of the capacitor.
+
+161
+00:14:10,960 --> 00:14:12,480
+This is our total impedance.
+
+162
+00:14:14,240 --> 00:14:18,000
+You can easily prove this result using Kirchhoff's laws, if you're not convinced.
+
+163
+00:14:19,920 --> 00:14:23,920
+A neat way we can illustrate impedance is by using a phaser diagram, like so.
+
+164
+00:14:24,880 --> 00:14:31,040
+Here, the resistance lies along the real x-axis, while the reactance lies along the imaginary y-axis.
+
+165
+00:14:32,000 --> 00:14:35,280
+Here we have written our impedance in complex number format,
+
+166
+00:14:35,280 --> 00:14:37,920
+but we can equally write it in polar format,
+
+167
+00:14:37,920 --> 00:14:41,760
+where the magnitude is simply the sum of the squares of resistance and reactance,
+
+168
+00:14:41,760 --> 00:14:46,560
+while the angle is tan to the minus one of the reactance over the impedance.
+
+169
+00:14:48,880 --> 00:14:52,560
+This angle is the exact same angle as the one between V and I.
+
+170
+00:14:53,760 --> 00:14:57,920
+This is known as the impedance triangle, and it summarizes everything neatly for us.
+
+171
+00:14:57,920 --> 00:15:03,440
+All in all, the impedance is the total opposition of the circuit's current flowing.
+
+172
+00:15:04,400 --> 00:15:11,040
+Its real part, the resistance, is the energy lost to heat, while its imaginary part, the reactance,
+
+173
+00:15:11,040 --> 00:15:15,120
+is the energy shuttled in and out of electric and magnetic fields,
+
+174
+00:15:15,120 --> 00:15:17,760
+which causes voltages and currents to fall out of step.
+
+175
+00:15:18,800 --> 00:15:21,520
+This is the effect of capacitors and inductors.
+
+176
+00:15:21,520 --> 00:15:27,360
+So with impedance, we've now uncovered the fundamentals of AC circuit behavior.
+
+177
+00:15:28,240 --> 00:15:32,400
+We now have a single quantity that captures the effects of energy loss and storage,
+
+178
+00:15:33,120 --> 00:15:38,800
+and a geometric picture that explains phase shifts, vector addition, and the behavior of real circuits.
+
+179
+00:15:40,240 --> 00:15:45,120
+An important question remains, however, what exactly goes on with the energy in power?
+
+180
+00:15:45,120 --> 00:15:51,280
+In part three of this series, we mentioned instantaneous and average power, but we never
+
+181
+00:15:51,280 --> 00:15:57,760
+properly related it to resistors, capacitors, and inductors. It turns out that using impedance,
+
+182
+00:15:57,760 --> 00:16:04,640
+resistance, and reactance, power in AC circuits becomes very intuitive, and fits perfectly into our
+
+183
+00:16:04,640 --> 00:16:11,040
+geometric picture. We'll explore all this in the next part. By the way, I will soon be releasing
+
+184
+00:16:11,040 --> 00:16:16,560
+practice problems for this video on the free CyberPhysics iOS app, which already contains practice
+
+185
+00:16:16,560 --> 00:16:19,840
+problems on capacitors and GTC physics.
+
+186
+00:16:19,840 --> 00:16:28,640
+Thanks for watching.
+
