@@ -1,25 +1,14 @@
 # decipher-physics-manim
 
-Public source for [Decipher Physics](https://www.youtube.com/@DecipherPhysics) Manim animations:
+The scene code behind the animated lectures on my YouTube channel,
+[Decipher Physics](https://www.youtube.com/@DecipherPhysics): electricity, AC circuits and thermodynamics.
 
-1. **`custom_definitions_concat.py`** — custom Manim helpers and classes (from your `manimlib` fork vs a baseline copy, plus module-level helpers from the video scripts).
-2. **`decipher_physics/`** — scene scripts for three lecture series: Electricity, AC Fundamentals, Thermodynamics.
+- `decipher_physics/`: one folder per lecture, with the scenes for each video.
+- `custom_definitions_concat.py`: the animations, classes and helper functions I added to ManimGL for these videos,
+  collected in one file.
 
-This repo does **not** include ManimGL. Install [3b1b/manim](https://github.com/3b1b/manim) or your own fork separately, then use the helpers in `custom_definitions_concat.py` as reference.
-
-## Layout
-
-```
-decipher-physics-manim/
-├── custom_definitions_concat.py
-├── decipher_physics/
-│   ├── Electricity/
-│   ├── AC_Fundamentals/
-│   └── Thermodynamics/
-├── README.md
-├── LICENSE
-└── .gitignore
-```
+The scenes run on [ManimGL](https://github.com/3b1b/manim), 3Blue1Brown's version of manim (not the Community
+edition), which is not included here.
 
 ## Running a scene
 
@@ -28,8 +17,10 @@ cd decipher_physics/Thermodynamics/L2_temp
 manimgl temperature.py Temperature1
 ```
 
-Search each `.py` file for `class ...Scene` or `InteractiveScene`. Use `-w` for interactive preview.
+This plays the scene in a window; add `-w` to render it to a video file. Each lecture's `.py` files hold several
+scenes, one per class.
 
-## License
+## Licence
 
-[MIT](LICENSE). Portions of `custom_definitions_concat.py` derive from [3b1b/manim](https://github.com/3b1b/manim) (MIT).
+MIT (see `LICENSE`). Parts of `custom_definitions_concat.py` come from ManimGL, copyright 3Blue1Brown LLC, also under
+the MIT licence; its notice is in `LICENSE-3b1b-manim.md`.
